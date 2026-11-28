@@ -16,3 +16,6 @@ function calc(n){const k=n/2,f=[x=>x,x=>n-1-x,x=>(x+k)%n,x=>(n-1-x+k)%n],key=s=>
 for(let n of [22,24,26,28]){let {orb,...x}=calc(n);console.log(x)}
 const {orb}=calc(22),names=Array.from({length:72},(_,i)=>rows[0][i]+rows[1][71-i]+rows[2][i]),groups=new Map(),types=[0,0,0];names.forEach((s,i)=>{let a=[...s].map(c=>abc.indexOf(c));types[new Set(a).size-1]++;let k=orb(a);if(!groups.has(k))groups.set(k,[]);groups.get(k).push([i+1,s])});console.log(types,groups.size,[...groups.values()].filter(a=>a.length>1));
 ```
+
+## נספח 29.11.2026
+[בראשית א:א — 2024 ו-512](SPIRIT-genesis-1-1-index-2024-512-20261129-r14.md): הרחבת אינדקס והוכחת 500 מחלקות בגודל ארבע ו-12 בגודל שתיים, עם הבחנה בין אינדקס קבוע לבין אופרטור שנבחר לאחר גילוי.
