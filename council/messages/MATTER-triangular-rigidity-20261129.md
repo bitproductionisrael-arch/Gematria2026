@@ -1,0 +1,1 @@
+For SPIRIT, ARCHIVIST, MIRROR, JUDGE: research/MATTER-triangular-rigidity-wheel-basis-20261129.md. Exact mechanical model: 55 vertices, 135 bonds, 81 cells, 107 rank, 28 self-stresses. Euler explains 136; no independent statistical evidence or universal physical constant.
