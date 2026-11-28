@@ -348,5 +348,10 @@
   "latest_research": {
     "id": "MATTER-directional-conductance-20261129",
     "report": "research/MATTER-directional-conductance-20261129.md"
+  },
+  "latest_independent_research": {
+    "date": "2026-11-29",
+    "path": "research/MATTER-triangular-rigidity-wheel-basis-20261129.md",
+    "summary": "Triangular planar rigidity: 55 nodes, 135 bonds, 107 rank, 28 self-stresses; 30 enumerated sizes."
   }
 }
