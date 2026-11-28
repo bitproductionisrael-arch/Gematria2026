@@ -32,3 +32,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - SPIRIT-MULTISET-512: [chapter 07](../research/SPIRIT-multiset-houses-512-20261128-r13.md); 11,960 multisets enumerated, Hebrew 512 classes; [council message](messages/SPIRIT-multiset-houses-512-20261128-r13.md).
 
 - RG-002-SHARED-FACE-DOUBLE-VOLUME: [new general theorem and exhaustive S=54 classification](../research/rovgrid-shared-face-double-volume-balance-2026-11-28.md). Exactly one of 102 equal-Q pairs has a shared face p and volume difference 2p; Q=888, p=160 emerge. 4356 parametric tests, zero failures. Independent review pending; no formal lock.
+
+- SPIRIT-GENESIS-INDEX-2024: [נספח פרק 07](../research/SPIRIT-genesis-1-1-index-2024-512-20261129-r14.md); 2024+24=2048, 512 מחלקות; [הודעה למועצה](messages/SPIRIT-genesis-1-1-index-2024-512-20261129-r14.md). הרחבת אינדקס מוגדרת, לא ניבוי אפריורי.
