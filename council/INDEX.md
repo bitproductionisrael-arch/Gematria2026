@@ -42,3 +42,6 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - SPIRIT-LABUSCHAGNE-54-55-136: [external source dossier](../research/SPIRIT-labuschagne-54-55-136-source-20261129.md); [ARCHIVIST notice](messages/SPIRIT-ARCHIVIST-labuschagne-54-55-136-20261129.md). Documented distinct tetraktys models, Psalm 23/90 balance and source-priority guidance.
 
 - SPIRIT-JOLANY-RADIX-NULL: [r16 exact audit](../research/SPIRIT-jolany-radix-null-20261129-r16.md); [council notice](../council/messages/SPIRIT-jolany-radix-null-20261129-r16.md). Base-cap sensitivity quantified; linguistic controls pending.
+
+
+- 29.11.2026 — רחל, יוסף, אחר: [מחקר](../research/SPIRIT-rachel-joseph-acher-20261129.md). 52+156=208; 520+156=676; אחר−אחד=196; עלי עין−יוסף=64. דרש בנפרד מפשט.
