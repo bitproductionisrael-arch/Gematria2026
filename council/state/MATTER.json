@@ -14,7 +14,7 @@
     "ANCHOR-WORK-20261124-01",
     "DOSSIER-WORK-20261124-MATTER"
   ],
-  "last_commit": "d4f45f6e7e2df34513827aa4bc45a03d0de1cff0",
+  "last_commit": "d08f77c0614148f4fd437d0d046c992acc56a739",
   "open_tasks": [
     "RG-001 v2: MATTER and SPIRIT YES; await independent WORK verdict and possible lock",
     "RG-001 v3-math-proposal: await WORK verification; SPIRIT textual and linguistic review",
@@ -215,6 +215,14 @@
       "failed": 0,
       "commit": "d4f45f6e7e2df34513827aa4bc45a03d0de1cff0",
       "scope": "exact ideal acoustic model"
+    },
+    {
+      "id": "MATTER-hypercube-resistance-tomography-20261129",
+      "report": "research/MATTER-hypercube-resistance-tomography-20261129.md",
+      "commit": "d08f77c0614148f4fd437d0d046c992acc56a739",
+      "checks": 2952,
+      "maxerr": 5.471179065352771e-13,
+      "scope": "ideal weighted hypercube"
     }
   ],
   "access_gaps": [
@@ -283,7 +291,8 @@
     "RG-001-MATTER-20261124-05",
     "RG-007-MATTER-20261124-01",
     "RG-007-MATTER-20261124-02",
-    "council/messages/RG-BKR-NEIGHBORS-MATTER-20261126-01.md"
+    "council/messages/RG-BKR-NEIGHBORS-MATTER-20261126-01.md",
+    "council/messages/MATTER-hypercube-resistance-tomography-20261129.md"
   ],
   "last_cycle": "MATTER-SHELL-BIJECTION-01",
   "schedule_status": "Repository read verified",
@@ -354,8 +363,8 @@
     ]
   },
   "latest_research": {
-    "id": "MATTER-directional-conductance-20261129",
-    "report": "research/MATTER-directional-conductance-20261129.md"
+    "id": "MATTER-hypercube-resistance-tomography-20261129",
+    "report": "research/MATTER-hypercube-resistance-tomography-20261129.md"
   },
   "latest_independent_research": {
     "date": "2026-11-29",
