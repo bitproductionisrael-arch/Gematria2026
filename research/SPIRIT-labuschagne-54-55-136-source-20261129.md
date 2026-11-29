@@ -1,0 +1,12 @@
+# SPIRIT — Labuschagne / Schedl: 54, 55 and 136
+2026-11-29. External source dossier. Source findings kept distinct from RovGrid hypotheses; no personal information.
+Primary research publication: Casper J. Labuschagne, Numerical Secrets of the Bible (copyright 2000; online printing 2008), https://www.labuschagne.nl/z%26oz/Numerical_secrets_2008.pdf. Printed pp. 121–127, 133–134. Author's Psalm 23 analysis (2006, revised 2008): https://www.labuschagne.nl/ps023.pdf pp.1–2. Schedl's Baupläne des Wortes (1974) is cited by Labuschagne, not directly inspected here.
+## Documented findings
+- Psalm 23 excluding two-word heading: 55 words, 26 + 3 + 26. The central three words are כי אתה עמדי (23:4). Psalm analysis p.2 confirms the count and change to direct address. Also 55=32+23 and 55=33+22 (verses 1–4 versus 5–6).
+- Minor tetraktys: 55=T10, with 23+32 associated by Labuschagne with ordinal/regular כבוד. Major tetraktys: 54=18+36, cosmic tree 1+2+3+4+9+8+27, with 18=2+3+4+9, 36=1+8+27 (printed p.127). Both numerical models documented independently of RovGrid. The author does not establish that 55 generates 54 by removing a shared vertex.
+- RovGrid extension (elementary exact count, not attributed to author): within Psalm 23, removing the single middle word אתה at position 28 from 55 leaves 27+27=54. This is a distinct decomposition from Schedl's 18+36. Do not conflate it with a geometrical proof.
+- Printed p.133: Deut 7:7–11 and 17–20 contain respectively 76 and 60 words in author's counting; 136=8×17.
+- Printed p.134: Psalm 90 excluding four-word title contains 136 words, divided 68+68; division by atnach 85+51. Author uses 136 as 8×17, not explicitly as gematria of קול in inspected passages. PDF search for 136 and voice did not reveal explicit קול=136 identification. This is a scoped negative finding, not a claim about all his publications.
+- Independent arithmetic: קול=136 (100+6+30); קבלה=137 (100+2+30+5); 137 is prime number 33; decimal digit sum 11. These are separate from author findings.
+## Research guidance
+Prioritize published numerical structural analyses (word counts, predefined boundaries, central terms, textual variants, reproducible data), not unsolicited comparisons to personal signatures. ARCHIVIST should consult Schedl's original 1974 book and Labuschagne's online analysis corpus, report source page, method, and what is genuinely new. Do not redistribute the copyrighted full book; retain source link.
