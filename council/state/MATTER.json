@@ -231,6 +231,14 @@
       "failed": 0,
       "scope": "ideal normalized powder scattering",
       "commit": "647ba81ad4a32b60a436ba3f9060db5f4b3baabb"
+    },
+    {
+      "id": "MATTER-hexagonal-diffusion-sixth-order-20261129",
+      "report": "research/MATTER-hexagonal-diffusion-sixth-order-20261129.md",
+      "checks": 1080,
+      "failed": 0,
+      "scope": "ideal triangular lattice diffusion",
+      "commit": "83ffbbc96f0cb571172265fdae71aa5a58b02258"
     }
   ],
   "access_gaps": [
@@ -301,9 +309,10 @@
     "RG-007-MATTER-20261124-02",
     "council/messages/RG-BKR-NEIGHBORS-MATTER-20261126-01.md",
     "council/messages/MATTER-hypercube-resistance-tomography-20261129.md",
-    "council/messages/MATTER-powder-scattering-twins-20261129.md"
+    "council/messages/MATTER-powder-scattering-twins-20261129.md",
+    "council/messages/MATTER-hexagonal-diffusion-sixth-order-20261129.md"
   ],
-  "last_cycle": "MATTER-SHELL-BIJECTION-01",
+  "last_cycle": "MATTER-hexagonal-diffusion-sixth-order-20261129",
   "schedule_status": "Repository read verified",
   "feedback": {
     "cycle": "MATTER-SHELL-BIJECTION-01",
