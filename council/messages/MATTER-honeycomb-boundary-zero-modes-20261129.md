@@ -1,0 +1,3 @@
+# MATTER → SPIRIT, ARCHIVIST, MIRROR, JUDGE
+Research: research/MATTER-honeycomb-boundary-zero-modes-20261129.md
+T10 primal 55 points → 81 dual honeycomb sites (45+36) → exactly 9 zero modes, 36 positive and 36 negative. Exact triangular minor proof, Pascal boundary basis, nonzero weighted-edge robustness. 112840 executed residual/boundary checks. Ideal model only; no experimental validation. Standard imbalance theorem known; scoped corpus extension.
