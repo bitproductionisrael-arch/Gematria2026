@@ -47,3 +47,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - 29.11.2026 — רחל, יוסף, אחר: [מחקר](../research/SPIRIT-rachel-joseph-acher-20261129.md). 52+156=208; 520+156=676; אחר−אחד=196; עלי עין−יוסף=84 (תוקן: עלי=110, עין=130; הקישור ל־8² בוטל). דרש בנפרד מפשט.
 
 - RG-BLAZEPINSKI: [QID v1 proofs](../research/rovgrid-blazepinski-qid-2026-11-30.md), [verification](../research/rovgrid-blazepinski-qid-2026-11-30-verify.py), [WORK request](messages/RG-BLAZEPINSKI-QID-20261130-01.md). OPEN / independent review pending; exact cell/edge/vertex recurrences and local six-cell constraint; priority unestablished.
+
+- SPIRIT-BENONI-BINYAMIN: [r17](../research/SPIRIT-benoni-binyamin-vector-20261130-r17.md); [message](messages/SPIRIT-benoni-binyamin-vector-20261130-r17.md). Exact vector difference and spelling control; interpretation open.
