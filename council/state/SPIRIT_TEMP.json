@@ -7,7 +7,7 @@
   "legacy_state_read_only": true,
   "research_memory": "ROVGRID_MEMORY_ANCHOR.md",
   "registry": "council/INDEX.md",
-  "last_verified_research": "research/SPIRIT-geez-halehame-verification-20261129-side01.md",
+  "last_verified_research": "research/SPIRIT-voice-width-peace-balance-20261129-r15.md",
   "research_history_preserved_in_corpus": true,
   "experiments": [
     {
@@ -39,6 +39,12 @@
       "research": "research/SPIRIT-geez-halehame-verification-20261129-side01.md",
       "previous": "research/SPIRIT-genesis-1-1-index-2024-512-20261129-r14.md",
       "verified": true
+    },
+    {
+      "date": "2026-11-29",
+      "research": "research/SPIRIT-voice-width-peace-balance-20261129-r15.md",
+      "previous": "research/SPIRIT-geez-halehame-verification-20261129-side01.md",
+      "verified": true
     }
   ],
   "processed_ids": [],
@@ -47,7 +53,8 @@
     "council/messages/SPIRIT-ordered-houses-reversal-20261128-r12.md",
     "council/messages/SPIRIT-multiset-houses-512-20261128-r13.md",
     "council/messages/SPIRIT-genesis-1-1-index-2024-512-20261129-r14.md",
-    "council/messages/SPIRIT-side-gap-closure-20261129-01.md"
+    "council/messages/SPIRIT-side-gap-closure-20261129-01.md",
+    "council/messages/SPIRIT-ARCHIVIST-voice-width-peace-20261129-r15.md"
   ],
   "open_tasks": [],
   "notes": "No legacy queues, ratings, pings or dependencies. Choose research independently."
