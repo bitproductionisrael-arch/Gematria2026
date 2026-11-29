@@ -377,7 +377,17 @@
   },
   "latest_independent_research": {
     "date": "2026-11-29",
-    "path": "research/MATTER-powder-scattering-twins-20261129.md",
-    "summary": "Equal s,e cuboids: identical Guinier slope; quartic difference 22.4 q^4."
-  }
+    "path": "research/MATTER-honeycomb-boundary-zero-modes-20261129.md",
+    "summary": "55 primal points, 81 dual sites, exactly 9 zero modes; Pascal boundary basis."
+  },
+  "independent_research_history": [
+    {
+      "id": "MATTER-honeycomb-boundary-zero-modes-20261129",
+      "report": "research/MATTER-honeycomb-boundary-zero-modes-20261129.md",
+      "checks": 112840,
+      "failed": 0,
+      "scope": "ideal bipartite tight-binding model",
+      "message": "council/messages/MATTER-honeycomb-boundary-zero-modes-20261129.md"
+    }
+  ]
 }
