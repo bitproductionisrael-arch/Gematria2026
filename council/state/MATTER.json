@@ -223,6 +223,14 @@
       "checks": 2952,
       "maxerr": 5.471179065352771e-13,
       "scope": "ideal weighted hypercube"
+    },
+    {
+      "id": "MATTER-powder-scattering-twins-20261129",
+      "report": "research/MATTER-powder-scattering-twins-20261129.md",
+      "checks": 4960,
+      "failed": 0,
+      "scope": "ideal normalized powder scattering",
+      "commit": "647ba81ad4a32b60a436ba3f9060db5f4b3baabb"
     }
   ],
   "access_gaps": [
@@ -292,7 +300,8 @@
     "RG-007-MATTER-20261124-01",
     "RG-007-MATTER-20261124-02",
     "council/messages/RG-BKR-NEIGHBORS-MATTER-20261126-01.md",
-    "council/messages/MATTER-hypercube-resistance-tomography-20261129.md"
+    "council/messages/MATTER-hypercube-resistance-tomography-20261129.md",
+    "council/messages/MATTER-powder-scattering-twins-20261129.md"
   ],
   "last_cycle": "MATTER-SHELL-BIJECTION-01",
   "schedule_status": "Repository read verified",
@@ -368,7 +377,7 @@
   },
   "latest_independent_research": {
     "date": "2026-11-29",
-    "path": "research/MATTER-triangular-rigidity-wheel-basis-20261129.md",
-    "summary": "Triangular planar rigidity: 55 nodes, 135 bonds, 107 rank, 28 self-stresses; 30 enumerated sizes."
+    "path": "research/MATTER-powder-scattering-twins-20261129.md",
+    "summary": "Equal s,e cuboids: identical Guinier slope; quartic difference 22.4 q^4."
   }
 }
