@@ -14,7 +14,7 @@
     "ANCHOR-WORK-20261124-01",
     "DOSSIER-WORK-20261124-MATTER"
   ],
-  "last_commit": "18f249a07d66cf12d6910e313ca9fa6791ad100a",
+  "last_commit": "d4f45f6e7e2df34513827aa4bc45a03d0de1cff0",
   "open_tasks": [
     "RG-001 v2: MATTER and SPIRIT YES; await independent WORK verdict and possible lock",
     "RG-001 v3-math-proposal: await WORK verification; SPIRIT textual and linguistic review",
@@ -207,6 +207,14 @@
       "failed": 0,
       "scope": "ideal transport model",
       "commit": "1e2585fbf90a9ca837b6c6d9c1dca701e51875e6"
+    },
+    {
+      "id": "MATTER-neumann-spectrum-peeling-20261129",
+      "report": "research/MATTER-neumann-spectrum-peeling-20261129.md",
+      "checks": 1540,
+      "failed": 0,
+      "commit": "d4f45f6e7e2df34513827aa4bc45a03d0de1cff0",
+      "scope": "exact ideal acoustic model"
     }
   ],
   "access_gaps": [
