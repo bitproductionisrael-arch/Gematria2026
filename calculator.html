@@ -650,6 +650,7 @@ const EN_ORD=makeEn(i=>i+1),EN_SUM=makeEn(i=>(i+1)*6),EN_REG=makeEn(tiered),EN_R
 const EN_PI_DIGITS='14159265358979323846264338';
 const EN_PI=makeEn(i=>Number(EN_PI_DIGITS[i]));
 const EN_PERATI_SIMPLE={},EN_PERATI={},EN_KIDMI={},EN_ZERO_STEP={};let _enkid=0;EN_ORDER.forEach(L=>{EN_PERATI_SIMPLE[L]=EN_ORD[L]**2;EN_PERATI_SIMPLE[L.toUpperCase()]=EN_PERATI_SIMPLE[L];EN_PERATI[L]=EN_REG[L]**2;EN_PERATI[L.toUpperCase()]=EN_PERATI[L];_enkid+=EN_REG[L];EN_KIDMI[L]=_enkid;EN_KIDMI[L.toUpperCase()]=_enkid;const v=EN_REG[L];EN_ZERO_STEP[L]=(v>=10&&v%10===0)?v/10:v;EN_ZERO_STEP[L.toUpperCase()]=EN_ZERO_STEP[L]});
+const EN_ATBASH_SIMPLE_X6=makeEn(i=>EN_SUM[EN_ORDER[25-i]]);
 const EN_ATBASH={},EN_ATBASH_ORD={},EN_ATBASH_LETTER={},EN_ALBAM={},EN_ALBAM_LETTER={},EN_AVGAD={},EN_AVGAD_LETTER={};
 EN_ORDER.forEach((L,i)=>{const a=L.toUpperCase(),mirror=EN_ORDER[25-i],shift=EN_ORDER[(i+1)%26];EN_ATBASH_LETTER[L]=mirror;EN_ATBASH_LETTER[a]=mirror.toUpperCase();EN_ATBASH[L]=EN_REG[mirror];EN_ATBASH[a]=EN_REG[mirror];EN_ATBASH_ORD[L]=EN_ORD[mirror];EN_ATBASH_ORD[a]=EN_ORD[mirror];EN_AVGAD_LETTER[L]=shift;EN_AVGAD_LETTER[a]=shift.toUpperCase();EN_AVGAD[L]=EN_REG[shift];EN_AVGAD[a]=EN_REG[shift]});
 for(let i=0;i<13;i++){const a=EN_ORDER[i],b=EN_ORDER[i+13];EN_ALBAM_LETTER[a]=b;EN_ALBAM_LETTER[a.toUpperCase()]=b.toUpperCase();EN_ALBAM_LETTER[b]=a;EN_ALBAM_LETTER[b.toUpperCase()]=a.toUpperCase();EN_ALBAM[a]=EN_REG[b];EN_ALBAM[a.toUpperCase()]=EN_REG[b];EN_ALBAM[b]=EN_REG[a];EN_ALBAM[b.toUpperCase()]=EN_REG[a]}
@@ -834,6 +835,7 @@ const METHODS={
   {key:'sumerian',cat:'base',name:'English Gematria',map:EN_SUM},
   {key:'atbashRegular',cat:'cipher',name:'English Atbash → Regular',map:EN_ATBASH,sub:EN_ATBASH_LETTER,research:true},
   {key:'atbashOrdinal',cat:'cipher',name:'English Atbash Ordinal',map:EN_ATBASH_ORD,sub:EN_ATBASH_LETTER,research:true},
+  {key:'atbashSimpleX6',cat:'cipher',name:'English Atbash – Simple ×6',map:EN_ATBASH_SIMPLE_X6,sub:EN_ATBASH_LETTER,research:true},
   {key:'albamRegular',cat:'cipher',name:'English ALBaM analogue / ROT13 → Regular / Research',map:EN_ALBAM,sub:EN_ALBAM_LETTER,research:true},
   {key:'avgadRegular',cat:'cipher',name:'English AVGaD analogue / +1 → Regular / Research',map:EN_AVGAD,sub:EN_AVGAD_LETTER,research:true},
   {key:'kidmiEnglish',cat:'base',name:'English Cumulative Alphabet / Kidmi analogue / Research',map:EN_KIDMI,research:true},
@@ -878,7 +880,7 @@ const METHOD_EN_NAMES={
  piAlphabet:'Pi π Alphabet',
  regular:'Regular / Mispar Hechrachi',final:'Final Letters',ordinal:'Ordinal / Mispar Siduri',finalOrdinal:'Final Ordinal',reduced:'Small',
  smallFinals:'Small Finals',wordReduced:'Reduced',wordReducedFinals:'Word Reduced (Finals)',digitReduced:'Digit Reduced',pythagorean:'English Small / Pythagorean',agrippaReduced:'Jewish Small',agrippaWordReduced:'Jewish Reduced',agrippaDigitReduced:'Jewish Digit Reduced',ruReduced:'Russian Small',ruWordReduced:'Russian Reduced',ruDigitReduced:'Russian Digit Reduced',reverseOrdinal:'Greek Atbash Ordinal',zeroStep:'Zero Reduction #1',
- atbash:'Atbash',atbashOrdinal:'Atbash Ordinal',albam:'ALBaM',albamOrdinal:'ALBaM Ordinal',avgad:'AVGaD',ayak:'AIQ BKR',kidmi:'Kidmi',peratiOrdinal:'Ordinal² / Perati',perati:'Regular² / Perati',
+ atbash:'Atbash',atbashOrdinal:'Atbash Ordinal',atbashSimpleX6:'English Atbash – Simple ×6',albam:'ALBaM',albamOrdinal:'ALBaM Ordinal',avgad:'AVGaD',ayak:'AIQ BKR',kidmi:'Kidmi',peratiOrdinal:'Ordinal² / Perati',perati:'Regular² / Perati',
  kolel:'Kolel (+1)',musafi:'Musafi (+letters)',achorayim:'Prefix Building / Mispar Boneh',positional:'Position × Value',
  equivalence:'Equivalence',ratzo:'Running & Returning',addsub:'Addition & Subtraction',cycleBkr:'Cycle BKR (Σ3)',
  latinMiluiUserSimple:'Latin Milui v0 → English Simple',latinMiluiUserReduced:'Reduced English Filling',latinMiluiUserRegular:'Latin Milui v0 → English Regular',
@@ -907,6 +909,7 @@ const METHOD_EN_HISTORY={
  wordReducedFinals:'Word Reduced (Finals): first apply Hebrew Small Finals (ך=5, ם=6, ן=7, ף=8, ץ=9), take each word\'s digital root separately, then sum the word roots. Genesis 1:1 = 32; ordinary Word Reduced = 37.',
  reverseOrdinal:'Greek Atbash Ordinal: mirror the 24 modern Greek letters and sum their ordinal positions.',
   atbashOrdinal:'Mirror each alphabetic character using Atbash, then sum its ordinal position. Hebrew uses 22 letters and English uses 26.',
+ atbashSimpleX6:'Mirror the 26-letter English alphabet without reversing the text, then multiply each mirrored ordinal by 6. Each mirrored pair sums to 162. This is a derived research method, not a separate historical cipher.',
  zeroStep:'Zero Reduction #1: remove one trailing zero from each letter value (400→40), then sum. Zero Reduction #2 (Small) removes all place-value zeros (400→4); word reduction is separate.',
  letterProductRegular:'Research operator: multiply the standard Hebrew numeric values of every recognized letter, across all words; not a sum.',
  letterProductOrdinal:'Research operator: multiply the Hebrew alphabet positions 1–22 of every recognized letter, across all words; not a sum.',
@@ -1272,6 +1275,7 @@ const METHOD_BOOK_DOCS={
   'ru:ruDigitReduced':{plain:'Russian Digit Reduced',original:'RovGrid final digit reduction',status:'modern',history:'שורש ספרתי לסכום Russian Small של הביטוי.',formula:'DR(sum Russian Small letters).'},
   'he:albamOrdinal':{plain:'אלב״ם סדרי',original:'ALBaM → Hebrew Ordinal',status:'derived',history:'מחליפים כל אות בשיטת אלב״ם (א↔ל, ב↔מ וכו׳) ומחברים את ערכי האותיות המוחלפות בגימטריה סדרית 1–22. אותיות סופיות מחושבות לפי אות הבסיס. השיטה נפרדת מאלב״ם הרגילה ואינה מחליפה אותה.',formula:'לכל אות במקום i באלף־בית (1–22): 1+((i−1+11) mod 22); מחברים את ערכי האותיות המוחלפות.'},
  'he:atbashOrdinal':{plain:'אתב״ש סדרי',original:'Atbash → Mispar Siduri / Mirror Ordinal',status:'derived',history:'מחליפים כל אות באות המראה באתב״ש ומחברים את הערכים הסידוריים 1–22. אותיות סופיות ממופות לאות הבסיס. מציג את חילופי האותיות ואת ערכיהן הסידוריים במפורש.',formula:'א→ת=22, ב→ש=21, …, ת→א=1; Σ(23−ordinal(letter)).'},
+ 'en:atbashSimpleX6':{plain:'English Atbash – Simple ×6',original:'English alphabet mirror → Simple ×6',status:'derived',history:'אתב״ש אנגלי: משקפים כל אות באלפבית בן 26 אותיות ללא שינוי סדר האותיות במילה, מכפילים את ערכה הסידורי המשוקף ב־6 ומחברים. כל זוג משוקף מסתכם ב־162. השיטה נשמרת לצד האתב״ש הסידורי והרגיל.',formula:'For original ordinal n: 6 × (27 − n). For L letters: 162 × L − 6 × Simple(text). A→Z=156, Z→A=6. Kundalini=888.'},
  'he:zeroStep':{plain:'צמצום אפס #1',original:'One-step zero reduction / הסרת אפס חד־שלבית',status:'modern',history:'שם התצוגה הקנוני לפי הגדרת המחקר: צמצום אפס #1. מכל ערך אות מסירים אפס אחד בלבד לפני חיבור האותיות (400→40). זה נפרד מצמצום אפס #2 (קטן: 400→4), ונפרד מצמצום מילים.',formula:'R₁(v)=v/10 if v≥10 and v is divisible by 10; otherwise R₁(v)=v. Then sum R₁(letter value).',aliases:['צמצום №1 / Reduction №1','הסרת אפס חד־שלבית']},
  'he:harmonicHalf':{plain:'חצי הרמוני',original:'Harmonic Half · site-developed',status:'modern',history:'פיתוח מחקרי של האתר (2026). אופרטור נפרד משלוש דרגות הצמצום: מתחיל מסכום D1 ומחלק את התוצאה השלמה בחזקות של 2. תצוגת הריבועים היא מודל גאומטרי של שטח/קנה־מידה.',formula:'H0 = D1 total. Hk = H0 / 2^k. Square model: count=2^k, area each=A0/2^k, side ratio=1/sqrt(2^k).'},
  'he:achorayim':{plain:'בניין קידומות',original:'Mispar Boneh-like prefix building',status:'conflict',history:'קונפליקט שם פתוח: הקוד מבצע סכומי קידומות מצטברים. התווית הישנה “מספר האחור · תוספת” אינה מתארת היטב את האלגוריתם.',formula:'For letters a₁…aₙ: sum (a₁)+(a₁+a₂)+…+(a₁+…+aₙ).',aliases:['מספר האחור · תוספת / Achorayim'],conflict:true},
@@ -2759,6 +2763,22 @@ console.assert(MILUI_NAMES['ת']==='תיו'&&MILUI_NAMES_TALMUDIC['ת']==='תו'
 console.assert(!syncRelevantMethods('תור',METHODS.he).some(m=>m.key==='final'||m.key==='smallFinals'),'No final-letter comparison methods without finals');
 console.assert(syncRelevantMethods('מלך',METHODS.he).some(m=>m.key==='final')&&syncRelevantMethods('מלך',METHODS.he).some(m=>m.key==='smallFinals'),'Final-letter methods active when finals exist');
 console.assert(T('Rov','en','atbashOrdinal')===26,'Rov English Atbash Ordinal 26');
+console.assert(T("Kundalini",'en','atbashSimpleX6')===888,"English Atbash Simple ×6: Kundalini = 888");
+console.assert(T("Genesis",'en','atbashSimpleX6')===666,"English Atbash Simple ×6: Genesis = 666");
+console.assert(T("Atbash",'en','atbashSimpleX6')===666,"English Atbash Simple ×6: Atbash = 666");
+console.assert(T("Holy Grail",'en','atbashSimpleX6')===816,"English Atbash Simple ×6: Holy Grail = 816");
+console.assert(T("Energy",'en','atbashSimpleX6')===528,"English Atbash Simple ×6: Energy = 528");
+console.assert(T("Trinity",'en','atbashSimpleX6')===444,"English Atbash Simple ×6: Trinity = 444");
+console.assert(T("Word",'en','atbashSimpleX6')===288,"English Atbash Simple ×6: Word = 288");
+console.assert(T("Truth",'en','atbashSimpleX6')===288,"English Atbash Simple ×6: Truth = 288");
+console.assert(T("Amit Mike Rov",'en','atbashSimpleX6')===966,"English Atbash Simple ×6: Amit Mike Rov = 966");
+console.assert(T("God",'en','atbashSimpleX6')===330,"English Atbash Simple ×6: God = 330");
+console.assert(T("Jesus",'en','atbashSimpleX6')===366,"English Atbash Simple ×6: Jesus = 366");
+console.assert(T("Logos",'en','atbashSimpleX6')===402,"English Atbash Simple ×6: Logos = 402");
+console.assert(T("aZ!",'en','atbashSimpleX6')===162,"English Atbash Simple ×6: aZ! = 162");
+console.assert(T("Rov",'en','atbashSimpleX6')===156,"English Atbash Simple ×6: Rov = 156");
+console.assert(EN_ORDER.every((L,i)=>EN_ATBASH_SIMPLE_X6[L]+EN_SUM[L]===162&&EN_ATBASH_SIMPLE_X6[L]===6*EN_ATBASH_ORD[L]&&EN_ATBASH_SIMPLE_X6[L]===EN_ATBASH_SIMPLE_X6[L.toUpperCase()]),'English Atbash Simple ×6 all 26 mirror invariants');
+console.assert(T('Kundalini','en','atbashRegular')===1696&&T('Kundalini','en','atbashOrdinal')===148,'Kundalini existing Atbash methods unchanged');
 console.assert(T('Amit Mike Rov','en','ordinal')===136,'English Simple 136');
 console.assert(T('Amit Mike Rov','en','sumerian')===816,'English Gematria 816');
 console.assert(T('Amit Mike Rov','en','regular')===874,'English Regular 874');
