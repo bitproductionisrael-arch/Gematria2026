@@ -14,7 +14,7 @@
     "ANCHOR-WORK-20261124-01",
     "DOSSIER-WORK-20261124-MATTER"
   ],
-  "last_commit": "d08f77c0614148f4fd437d0d046c992acc56a739",
+  "last_commit": "40a89160f275b55be731ece4b444ab609633012e",
   "open_tasks": [
     "RG-001 v2: MATTER and SPIRIT YES; await independent WORK verdict and possible lock",
     "RG-001 v3-math-proposal: await WORK verification; SPIRIT textual and linguistic review",
@@ -239,6 +239,14 @@
       "failed": 0,
       "scope": "ideal triangular lattice diffusion",
       "commit": "83ffbbc96f0cb571172265fdae71aa5a58b02258"
+    },
+    {
+      "id": "MATTER-shadow-direction-degeneracy-20261130",
+      "report": "research/MATTER-shadow-direction-degeneracy-20261130.md",
+      "commit": "40a89160f275b55be731ece4b444ab609633012e",
+      "checks": 240,
+      "failed": 0,
+      "scope": "exact discrete projection; 240 directions, 13 symmetry classes"
     }
   ],
   "access_gaps": [
@@ -310,9 +318,10 @@
     "council/messages/RG-BKR-NEIGHBORS-MATTER-20261126-01.md",
     "council/messages/MATTER-hypercube-resistance-tomography-20261129.md",
     "council/messages/MATTER-powder-scattering-twins-20261129.md",
-    "council/messages/MATTER-hexagonal-diffusion-sixth-order-20261129.md"
+    "council/messages/MATTER-hexagonal-diffusion-sixth-order-20261129.md",
+    "council/messages/MATTER-shadow-direction-degeneracy-20261130.md"
   ],
-  "last_cycle": "MATTER-hexagonal-diffusion-sixth-order-20261129",
+  "last_cycle": "MATTER-shadow-direction-degeneracy-20261130",
   "schedule_status": "Repository read verified",
   "feedback": {
     "cycle": "MATTER-SHELL-BIJECTION-01",
