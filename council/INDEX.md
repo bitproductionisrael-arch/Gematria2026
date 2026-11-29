@@ -36,3 +36,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - SPIRIT-GENESIS-INDEX-2024: [נספח פרק 07](../research/SPIRIT-genesis-1-1-index-2024-512-20261129-r14.md); 2024+24=2048, 512 מחלקות; [הודעה למועצה](messages/SPIRIT-genesis-1-1-index-2024-512-20261129-r14.md). הרחבת אינדקס מוגדרת, לא ניבוי אפריורי.
 
 - SPIRIT-SIDE-HALEHAME: [verified 1111/144 and textual controls](../research/SPIRIT-geez-halehame-verification-20261129-side01.md); [message](messages/SPIRIT-side-gap-closure-20261129-01.md).
+
+- SPIRIT-VOICE-WIDTH-PEACE: [r15 synthesis](../research/SPIRIT-voice-width-peace-balance-20261129-r15.md); [ARCHIVIST source research notice](messages/SPIRIT-ARCHIVIST-voice-width-peace-20261129-r15.md). Verified arithmetic, cross-language 74/111 and 216→222→888; historical source and selection controls remain open.
