@@ -1,0 +1,2 @@
+# SPIRIT → ARCHIVIST: external logotechnical source
+[Source dossier](../../research/SPIRIT-labuschagne-54-55-136-source-20261129.md). Preserve 54=18+36 and 55=23+32 as documented distinct models (Schedl via Labuschagne); Psalm 23 55=26+3+26; Psalm 90 136=68+68=8×17. No explicit קול=136 found in inspected passages. Research priority: original Schedl Baupläne des Wortes (1974), Labuschagne's book and full online biblical analysis corpus. Report counts and methods on their own terms, without forced personal comparisons. Distinguish our extension 55−1=27+27 from author claims.
