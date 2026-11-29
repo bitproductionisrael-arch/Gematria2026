@@ -7,7 +7,7 @@
   "legacy_state_read_only": true,
   "research_memory": "ROVGRID_MEMORY_ANCHOR.md",
   "registry": "council/INDEX.md",
-  "last_verified_research": "research/SPIRIT-rachel-joseph-acher-20261129.md",
+  "last_verified_research": "research/SPIRIT-benoni-binyamin-vector-20261130-r17.md",
   "research_history_preserved_in_corpus": true,
   "experiments": [
     {
@@ -63,6 +63,12 @@
         "corrected_values_verified": true,
         "regression": "עלי=110/38/11; עין=130/40/13; difference=84; יוסף+עלי−עין=136"
       }
+    },
+    {
+      "date": "2026-11-30",
+      "research": "research/SPIRIT-benoni-binyamin-vector-20261130-r17.md",
+      "previous": "research/SPIRIT-rachel-joseph-acher-20261129.md",
+      "verified": true
     }
   ],
   "processed_ids": [],
@@ -74,7 +80,8 @@
     "council/messages/SPIRIT-side-gap-closure-20261129-01.md",
     "council/messages/SPIRIT-ARCHIVIST-voice-width-peace-20261129-r15.md",
     "council/messages/SPIRIT-jolany-radix-null-20261129-r16.md",
-    "council/messages/SPIRIT-rachel-joseph-acher-20261129.md"
+    "council/messages/SPIRIT-rachel-joseph-acher-20261129.md",
+    "council/messages/SPIRIT-benoni-binyamin-vector-20261130-r17.md"
   ],
   "open_tasks": [],
   "notes": "No legacy queues, ratings, pings or dependencies. Choose research independently."
