@@ -42,7 +42,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 .method-pane,.detail-pane{min-height:0;overflow:hidden}.method-pane{display:grid;grid-template-rows:auto auto minmax(0,1fr);gap:10px;padding:12px;border:1px solid #253444;border-radius:18px;background:radial-gradient(circle at 80% 0%,rgba(99,169,255,.11),transparent 32%),linear-gradient(180deg,#0d151f,#0a1017);box-shadow:inset 0 1px 0 rgba(255,255,255,.03),0 14px 40px rgba(0,0,0,.18)}
 .dock-title{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}.dock-title b{font-size:15px}.dock-title span{font-size:10px;color:var(--muted)}
 .category-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.category-tabs button{font-size:12px;padding:9px 5px;border-radius:12px}
-.method-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(68px,auto);gap:8px;min-height:0;overflow:auto;padding-inline-end:2px;align-content:start}.method-btn{text-align:right;padding:9px 10px;min-width:0;border-radius:13px;background:#0b121a}.method-btn:hover{background:#101b27}.method-btn .mn{font-size:11px;line-height:1.25;white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.method-btn .mv{font-size:24px;font-weight:900;direction:ltr;color:var(--blue);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}.method-btn.active{box-shadow:0 0 0 1px rgba(216,173,85,.28),0 0 22px rgba(216,173,85,.08)}.method-btn.active .mv{color:#ffe2a0}.method-delta{margin-top:4px;font-size:9px;line-height:1.2;color:var(--muted);white-space:normal}.method-delta.ok{color:#b9f4c8}.method-delta.no{color:#ffc1bd}
+.method-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(68px,auto);gap:8px;min-height:0;overflow:auto;padding-inline-end:2px;align-content:start}.method-grid:dir(rtl)>[data-method="atbashSimpleX6"]{grid-row:1;grid-column:1}.method-grid:dir(rtl):has(>[data-method="atbashSimpleX6"])>[data-method="ordinal"]{grid-row:1;grid-column:2}.method-grid:dir(ltr)>[data-method="atbashSimpleX6"]{grid-row:1;grid-column:2}.method-grid:dir(ltr):has(>[data-method="atbashSimpleX6"])>[data-method="ordinal"]{grid-row:1;grid-column:1}.method-btn{text-align:right;padding:9px 10px;min-width:0;border-radius:13px;background:#0b121a}.method-btn:hover{background:#101b27}.method-btn .mn{font-size:11px;line-height:1.25;white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.method-btn .mv{font-size:24px;font-weight:900;direction:ltr;color:var(--blue);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}.method-btn.active{box-shadow:0 0 0 1px rgba(216,173,85,.28),0 0 22px rgba(216,173,85,.08)}.method-btn.active .mv{color:#ffe2a0}.method-delta{margin-top:4px;font-size:9px;line-height:1.2;color:var(--muted);white-space:normal}.method-delta.ok{color:#b9f4c8}.method-delta.no{color:#ffc1bd}
 .mobile-method{display:none;width:100%;height:42px;padding:6px}
 .detail-pane{display:grid;grid-template-rows:auto auto minmax(0,1fr);gap:8px}.detail-head{display:flex;align-items:flex-start;gap:10px;justify-content:space-between}.detail-title{min-width:0}.detail-title .biglabel{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.detail-title .tiny{margin-top:3px}.detail-actions{display:flex;gap:5px}
 .detail-body{min-height:0;display:grid;grid-template-columns:1.05fr .95fr;gap:8px}.box{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:8px;min-height:0;overflow:hidden}.box h3{font-size:12px;margin:0 0 6px;color:#dbe3eb}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;direction:rtl;text-align:right;font-size:15px;line-height:1.7}.ellipsis{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wordnav{display:flex;gap:6px;align-items:center;margin-bottom:6px}.wordnav .grow{flex:1;text-align:center;font-size:13px;color:var(--muted)}
@@ -825,6 +825,7 @@ const METHODS={
   {key:'ruRatzoOrdinal',cat:'ops',name:'Russian Running & Returning · Ordinal',map:RU_ORD,transform:pyramid,transformName:'prefixes out + return',ratzo:true,research:true}
  ],
  en:[
+  {key:'atbashSimpleX6',cat:'base',name:'English Atbash – Simple ×6',map:EN_ATBASH_SIMPLE_X6,sub:EN_ATBASH_LETTER,research:true},
   {key:'ordinal',cat:'base',name:'English Simple',map:EN_ORD},
   {key:'wordPositionEnglish',cat:'ops',name:'English Word Position ×',map:EN_SUM,transform:wordPositionWeight,transformName:'letter value × word letter count',research:true},
   {key:'wordPositionSimple',cat:'ops',name:'Simple Word Position ×',map:EN_ORD,transform:wordPositionWeight,transformName:'letter value × word letter count',research:true},
@@ -835,7 +836,6 @@ const METHODS={
   {key:'sumerian',cat:'base',name:'English Gematria',map:EN_SUM},
   {key:'atbashRegular',cat:'cipher',name:'English Atbash → Regular',map:EN_ATBASH,sub:EN_ATBASH_LETTER,research:true},
   {key:'atbashOrdinal',cat:'cipher',name:'English Atbash Ordinal',map:EN_ATBASH_ORD,sub:EN_ATBASH_LETTER,research:true},
-  {key:'atbashSimpleX6',cat:'cipher',name:'English Atbash – Simple ×6',map:EN_ATBASH_SIMPLE_X6,sub:EN_ATBASH_LETTER,research:true},
   {key:'albamRegular',cat:'cipher',name:'English ALBaM analogue / ROT13 → Regular / Research',map:EN_ALBAM,sub:EN_ALBAM_LETTER,research:true},
   {key:'avgadRegular',cat:'cipher',name:'English AVGaD analogue / +1 → Regular / Research',map:EN_AVGAD,sub:EN_AVGAD_LETTER,research:true},
   {key:'kidmiEnglish',cat:'base',name:'English Cumulative Alphabet / Kidmi analogue / Research',map:EN_KIDMI,research:true},
@@ -945,6 +945,7 @@ function calcLang(){try{return window.SiteI18n?.get?.()||localStorage.getItem('g
 function L(he,en){return calcLang()==='en'?en:he}
 function methodUiName(m){
  if(!m)return'';
+ if((m.key==='ordinal'&&m.map===EN_ORD)||(m.key==='wordReduced'&&m.map===EN_RED))return m.name;
  if(calcLang()!=='en')return m.name||'';
  if(METHOD_EN_NAMES[m.key])return METHOD_EN_NAMES[m.key];
  return m.name||'';
@@ -1675,7 +1676,7 @@ function magnetQueryPrefix(r){
 }
 function methodByKey(key){return current.results.find(r=>r.method.key===key)||current.results[0]}
 function categories(){return [...new Set(METHODS[current.script].map(m=>m.cat))]}
-function defaultBaseKeys(script){const preferred=script==='he'?['regular','reduced','ordinal']:script==='el'?['isopsephy','ordinalAncient27','ordinal']:script==='ru'?['ruRegular','ruOrdinal','ruReduced','ruWordReduced']:['pythagorean','ordinal','sumerian','agrippa','agrippaDeltaSimple'];const valid=new Set(current.results.map(r=>r.method.key));return preferred.filter(k=>valid.has(k))}
+function defaultBaseKeys(script){const preferred=script==='he'?['regular','reduced','ordinal']:script==='el'?['isopsephy','ordinalAncient27','ordinal']:script==='ru'?['ruRegular','ruOrdinal','ruReduced','ruWordReduced']:(calcLang()==='en'?['ordinal','atbashSimpleX6','pythagorean','wordReduced','sumerian','agrippa','agrippaDeltaSimple']:['atbashSimpleX6','ordinal','pythagorean','wordReduced','sumerian','agrippa','agrippaDeltaSimple']);const valid=new Set(current.results.map(r=>r.method.key));return preferred.filter(k=>valid.has(k))}
 function ensureSelection(){const cats=categories();if(!cats.includes(state.category))state.category=cats[0]||'base';const inCat=current.results.filter(r=>r.method.cat===state.category);if(!current.results.some(r=>r.method.key===state.methodKey)||!inCat.some(r=>r.method.key===state.methodKey))state.methodKey=(inCat[0]||current.results[0])?.method.key||null;const valid=new Set(current.results.map(r=>r.method.key));state.selectedMethods=(state.selectedMethods||[]).filter(k=>valid.has(k));if(!state.selectionTouched){state.selectedMethods=defaultBaseKeys(current.script)}if(!state.selectedMethods.length&&state.methodKey)state.selectedMethods=[state.methodKey];if(!current.results.some(r=>r.method.key===state.numKey))state.numKey=state.methodKey}
 
 /* ---------- render helpers ---------- */
@@ -2783,6 +2784,9 @@ console.assert(T('Amit Mike Rov','en','ordinal')===136,'English Simple 136');
 console.assert(T('Amit Mike Rov','en','sumerian')===816,'English Gematria 816');
 console.assert(T('Amit Mike Rov','en','regular')===874,'English Regular 874');
 console.assert(T('Amit Mike Rov','en','wordReduced')===10,'English Simple Reduced 10');
+console.assert(T('Kundalini','en','wordReduced')===5,'Kundalini English Reduced 5');
+console.assert(METHODS.en[0].key==='atbashSimpleX6'&&METHODS.en[1].key==='ordinal'&&METHODS.en[0].cat==='base','English base Atbash beside Simple');
+console.assert(METHODS.en.filter(m=>m.key==='wordReduced').length===1,'English Reduced single existing method');
 console.assert(T('Amit Mike Rov','en','achorayimRegular')===1364,'English Achorayim Regular 1364');
 console.assert(T('Amit Mike Rov','en','positionalRegular')===2456,'English Positional Regular 2456');
 console.assert(T('Amit Mike Rov','en','equivalenceRegular')===1910,'English Equivalence Regular 1910');
