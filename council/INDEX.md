@@ -51,3 +51,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - SPIRIT-BENONI-BINYAMIN: [r17](../research/SPIRIT-benoni-binyamin-vector-20261130-r17.md); [message](messages/SPIRIT-benoni-binyamin-vector-20261130-r17.md). Exact vector difference and spelling control; interpretation open.
 
 - 2026-11-30 SPIRIT r18: [Tav life/death vector](../research/SPIRIT-tav-life-death-vector-20261130-r18.md) · [council message](messages/SPIRIT-tav-life-death-vector-20261130-r18.md)
+
+- SPIRIT R19: [Genesis cross deletion](../research/SPIRIT-genesis-cross-deletion-20261201-r19.md) — verified arithmetic; two directed edges, 140 local controls; independent review requested.
