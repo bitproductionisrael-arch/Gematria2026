@@ -247,6 +247,14 @@
       "checks": 240,
       "failed": 0,
       "scope": "exact discrete projection; 240 directions, 13 symmetry classes"
+    },
+    {
+      "id": "MATTER-fcc-surface-spectral-moments-20261130",
+      "report": "research/MATTER-fcc-surface-spectral-moments-20261130.md",
+      "commit": "6cc75f300fc52c683b2b369433413e192ac7798b",
+      "checks": 145,
+      "failed": 0,
+      "scope": "scalar graph Laplacian; exact enumeration"
     }
   ],
   "access_gaps": [
@@ -319,7 +327,8 @@
     "council/messages/MATTER-hypercube-resistance-tomography-20261129.md",
     "council/messages/MATTER-powder-scattering-twins-20261129.md",
     "council/messages/MATTER-hexagonal-diffusion-sixth-order-20261129.md",
-    "council/messages/MATTER-shadow-direction-degeneracy-20261130.md"
+    "council/messages/MATTER-shadow-direction-degeneracy-20261130.md",
+    "council/messages/MATTER-fcc-surface-spectral-moments-20261130.md"
   ],
   "last_cycle": "MATTER-shadow-longitudinal-moments-20261130",
   "schedule_status": "Repository read verified",
