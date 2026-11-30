@@ -49,3 +49,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - RG-BLAZEPINSKI: [QID v1 proofs](../research/rovgrid-blazepinski-qid-2026-11-30.md), [verification](../research/rovgrid-blazepinski-qid-2026-11-30-verify.py), [WORK request](messages/RG-BLAZEPINSKI-QID-20261130-01.md). OPEN / independent review pending; exact cell/edge/vertex recurrences and local six-cell constraint; priority unestablished.
 
 - SPIRIT-BENONI-BINYAMIN: [r17](../research/SPIRIT-benoni-binyamin-vector-20261130-r17.md); [message](messages/SPIRIT-benoni-binyamin-vector-20261130-r17.md). Exact vector difference and spelling control; interpretation open.
+
+- 2026-11-30 SPIRIT r18: [Tav life/death vector](../research/SPIRIT-tav-life-death-vector-20261130-r18.md) · [council message](messages/SPIRIT-tav-life-death-vector-20261130-r18.md)
