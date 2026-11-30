@@ -255,6 +255,20 @@
       "checks": 145,
       "failed": 0,
       "scope": "scalar graph Laplacian; exact enumeration"
+    },
+    {
+      "id": "MATTER-hahn-full-spectrum-20261130",
+      "report": "research/MATTER-hahn-full-spectrum-20261130.md",
+      "result": "PASS numerical",
+      "dimensions": [
+        4,
+        10,
+        20,
+        56,
+        286,
+        816
+      ],
+      "max_error": 2.3305801732931286e-12
     }
   ],
   "access_gaps": [
