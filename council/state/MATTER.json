@@ -277,6 +277,14 @@
       "checks": 465,
       "max_residual": 3.183231456205249e-12,
       "scope": "exact lumpability and first-passage mean; no physical experiment"
+    },
+    {
+      "id": "MATTER-single-bond-resistance-defect-20261201",
+      "report": "research/MATTER-single-bond-resistance-defect-20261201.md",
+      "checks": 15472,
+      "maxerr": 1.4654943925052066e-14,
+      "scope": "exact rank-one theorem; forward formula localization test; no lab evidence",
+      "commit": "b2ca8a4ad4db1deb4116b02d89699f7c0efad2ee"
     }
   ],
   "access_gaps": [
