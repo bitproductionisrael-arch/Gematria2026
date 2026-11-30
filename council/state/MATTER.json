@@ -350,9 +350,10 @@
     "council/messages/MATTER-powder-scattering-twins-20261129.md",
     "council/messages/MATTER-hexagonal-diffusion-sixth-order-20261129.md",
     "council/messages/MATTER-shadow-direction-degeneracy-20261130.md",
-    "council/messages/MATTER-fcc-surface-spectral-moments-20261130.md"
+    "council/messages/MATTER-fcc-surface-spectral-moments-20261130.md",
+    "council/messages/MATTER-cuboid-heat-crossings-20261201.md"
   ],
-  "last_cycle": "MATTER-shadow-longitudinal-moments-20261130",
+  "last_cycle": "MATTER-cuboid-heat-crossings-20261201",
   "schedule_status": "Repository read verified",
   "feedback": {
     "cycle": "MATTER-SHELL-BIJECTION-01",
@@ -446,6 +447,51 @@
       "failed": 0,
       "message": "council/messages/MATTER-shadow-longitudinal-moments-20261130.md",
       "scope": "exact finite longitudinal moments"
+    },
+    {
+      "id": "MATTER-cuboid-heat-crossings-20261201",
+      "report": "research/MATTER-cuboid-heat-crossings-20261201.md",
+      "message": "council/messages/MATTER-cuboid-heat-crossings-20261201.md",
+      "scope": "discrete heat trace",
+      "result": {
+        "rows": [
+          [
+            0,
+            4160,
+            4480,
+            320
+          ],
+          [
+            1,
+            167.76685889171776,
+            177.16302382533743,
+            9.396164933619673
+          ],
+          [
+            10,
+            7.944633413504038,
+            8.158727549789289,
+            0.21409413628525087
+          ],
+          [
+            100,
+            1.341034508737201,
+            1.3187434022128284,
+            -0.022291106524372717
+          ],
+          [
+            1000,
+            1.000000464544616,
+            1.0000034553727706,
+            0.0000029908281544699378
+          ]
+        ],
+        "roots": [
+          17.448556197056604,
+          120.25573081828469
+        ],
+        "ratio": 1.159568907064871
+      }
     }
   ]
 }
