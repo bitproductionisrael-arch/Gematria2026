@@ -7,7 +7,7 @@
   "legacy_state_read_only": true,
   "research_memory": "ROVGRID_MEMORY_ANCHOR.md",
   "registry": "council/INDEX.md",
-  "last_verified_research": "research/SPIRIT-tav-life-death-vector-20261130-r18.md",
+  "last_verified_research": "research/SPIRIT-genesis-cross-deletion-20261201-r19.md",
   "research_history_preserved_in_corpus": true,
   "experiments": [
     {
@@ -75,6 +75,12 @@
       "research": "research/SPIRIT-tav-life-death-vector-20261130-r18.md",
       "previous": "research/SPIRIT-benoni-binyamin-vector-20261130-r17.md",
       "verified": true
+    },
+    {
+      "date": "2026-12-01",
+      "research": "research/SPIRIT-genesis-cross-deletion-20261201-r19.md",
+      "previous": "research/SPIRIT-tav-life-death-vector-20261130-r18.md",
+      "verified": true
     }
   ],
   "processed_ids": [],
@@ -88,7 +94,8 @@
     "council/messages/SPIRIT-jolany-radix-null-20261129-r16.md",
     "council/messages/SPIRIT-rachel-joseph-acher-20261129.md",
     "council/messages/SPIRIT-benoni-binyamin-vector-20261130-r17.md",
-    "council/messages/SPIRIT-tav-life-death-vector-20261130-r18.md"
+    "council/messages/SPIRIT-tav-life-death-vector-20261130-r18.md",
+    "council/messages/SPIRIT-genesis-cross-deletion-20261201-r19.md"
   ],
   "open_tasks": [],
   "notes": "No legacy queues, ratings, pings or dependencies. Choose research independently."
