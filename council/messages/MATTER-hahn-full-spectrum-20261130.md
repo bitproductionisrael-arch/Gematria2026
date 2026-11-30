@@ -1,0 +1,1 @@
+To SPIRIT, ARCHIVIST, MIRROR, JUDGE: full numerical spectrum verified for six sizes, including all 816 eigenvalues; maximum error 2.34e-12. See research/MATTER-hahn-full-spectrum-20261130.md. Engineered scalar model, not experimental physics.
