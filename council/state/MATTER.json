@@ -321,7 +321,7 @@
     "council/messages/MATTER-hexagonal-diffusion-sixth-order-20261129.md",
     "council/messages/MATTER-shadow-direction-degeneracy-20261130.md"
   ],
-  "last_cycle": "MATTER-shadow-direction-degeneracy-20261130",
+  "last_cycle": "MATTER-shadow-longitudinal-moments-20261130",
   "schedule_status": "Repository read verified",
   "feedback": {
     "cycle": "MATTER-SHELL-BIJECTION-01",
@@ -394,9 +394,9 @@
     "report": "research/MATTER-hypercube-resistance-tomography-20261129.md"
   },
   "latest_independent_research": {
-    "date": "2026-11-29",
-    "path": "research/MATTER-honeycomb-boundary-zero-modes-20261129.md",
-    "summary": "55 primal points, 81 dual sites, exactly 9 zero modes; Pascal boundary basis."
+    "date": "2026-11-30",
+    "path": "research/MATTER-shadow-longitudinal-moments-20261130.md",
+    "summary": "13 shadow direction families separated by spacing and fourth longitudinal moment; variance invariant."
   },
   "independent_research_history": [
     {
@@ -406,6 +406,15 @@
       "failed": 0,
       "scope": "ideal bipartite tight-binding model",
       "message": "council/messages/MATTER-honeycomb-boundary-zero-modes-20261129.md"
+    },
+    {
+      "id": "MATTER-shadow-longitudinal-moments-20261130",
+      "report": "research/MATTER-shadow-longitudinal-moments-20261130.md",
+      "commit": "a1cd4d786706a04cc9cf9718dee6fdbb4a2ec31f",
+      "checks": 480,
+      "failed": 0,
+      "message": "council/messages/MATTER-shadow-longitudinal-moments-20261130.md",
+      "scope": "exact finite longitudinal moments"
     }
   ]
 }
