@@ -269,6 +269,14 @@
         816
       ],
       "max_error": 2.3305801732931286e-12
+    },
+    {
+      "id": "MATTER-hahn-corner-first-passage-20261130",
+      "report": "research/MATTER-hahn-corner-first-passage-20261130.md",
+      "commit": "5393dce540e5a50e96923f118882c971718d6dc3",
+      "checks": 465,
+      "max_residual": 3.183231456205249e-12,
+      "scope": "exact lumpability and first-passage mean; no physical experiment"
     }
   ],
   "access_gaps": [
