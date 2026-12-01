@@ -309,6 +309,14 @@
       "failed": 0,
       "scope": "exact parallel bond transfer resistance and spanning tree redundancy",
       "commit": "525eac7c9d19f11e5b247884b805e4f9c4a12338"
+    },
+    {
+      "id": "MATTER-cycle-trap-spacing-20261201",
+      "report": "research/MATTER-cycle-trap-spacing-20261201.md",
+      "checks": 262140,
+      "failed": 0,
+      "scope": "exact periodic random walk with perfect traps",
+      "commit": "c43d3390639f58ed06d9dff12321e29edc10ef6c"
     }
   ],
   "access_gaps": [
