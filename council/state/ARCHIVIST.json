@@ -34,9 +34,11 @@
     "next": "Collate Latin Agrippa III.11/25 and Reuchlin; preserve prior source tasks and reading cursors."
   },
   "YHWH_PI_4": {
-    "completed": 3,
-    "verified_path": "research/ARCHIVIST-YHWH-PI-4-cycle3-20261202.md",
-    "verified_blob": "b6ecccceb6d41834d96f67af511a55964695cfd9",
-    "next": "cycle 4: synthesis and historical comparison"
+    "completed": 4,
+    "verified_path": "research/ARCHIVIST-YHWH-PI-4-cycle4-20261202.md",
+    "verified_blob": "6f21f352ccd235a4ced5b09511b8be2e16afd4ce",
+    "next": "Resume Shanahan/Jolany source dossier and prior reading cursors",
+    "previous_verified_path": "research/ARCHIVIST-YHWH-PI-4-cycle3-20261202.md",
+    "previous_verified_blob": "b6ecccceb6d41834d96f67af511a55964695cfd9"
   }
 }
