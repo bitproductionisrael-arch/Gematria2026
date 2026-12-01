@@ -34,9 +34,9 @@
     "next": "Collate Latin Agrippa III.11/25 and Reuchlin; preserve prior source tasks and reading cursors."
   },
   "YHWH_PI_4": {
-    "completed": 1,
-    "verified_path": "research/ARCHIVIST-YHWH-PI-4-cycle1-20261202.md",
-    "verified_blob": "77201c84dce327fa411e6b6acab2e877e44866ae",
-    "next": "independent proof and rational interval certification"
+    "completed": 2,
+    "verified_path": "research/ARCHIVIST-YHWH-PI-4-cycle2-20261202.md",
+    "verified_blob": "fa6b3420fb3042cb948feb90a2fd46d163905818",
+    "next": "cycle 3: controls and nonuniqueness"
   }
 }
