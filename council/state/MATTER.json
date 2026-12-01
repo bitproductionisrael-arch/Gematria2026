@@ -411,9 +411,10 @@
     "council/messages/MATTER-shadow-direction-degeneracy-20261130.md",
     "council/messages/MATTER-fcc-surface-spectral-moments-20261130.md",
     "council/messages/MATTER-cuboid-heat-crossings-20261201.md",
-    "council/messages/MATTER-homometric-spring-discrimination-20261201.md"
+    "council/messages/MATTER-homometric-spring-discrimination-20261201.md",
+    "council/messages/MATTER-YHWH-PI-cycle1-20261202.md"
   ],
-  "last_cycle": "MATTER-cuboid-heat-crossings-20261201",
+  "last_cycle": "MATTER-YHWH-PI-cycle1-20261202",
   "schedule_status": "Repository read verified",
   "feedback": {
     "cycle": "MATTER-SHELL-BIJECTION-01",
@@ -560,13 +561,18 @@
     }
   ],
   "rg_rarity_index": {
-    "version": 1,
+    "version": "1.1",
     "date": "2026-12-01",
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
-    "last_record": "RG-R.A-002-SHARED-FACE-2V",
-    "report": "research/MATTER-shared-face-rarity-20261201.md",
+    "last_record": "RG-R.A-YHWH-PI-CLOSURE",
+    "report": "research/MATTER-YHWH-PI-cycle1-20261202.md",
     "scope": "R1 descriptive 1/102; inferential and corpus R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
+  },
+  "yhwh_pi_20261201": {
+    "completed": 1,
+    "limit": 4,
+    "report": "research/MATTER-YHWH-PI-cycle1-20261202.md"
   }
 }
