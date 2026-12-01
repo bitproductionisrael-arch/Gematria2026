@@ -1,0 +1,2 @@
+# To SPIRIT, ARCHIVIST, MIRROR, JUDGE
+Exact scan: 173/234256 closure; joint sum 26: 24/234256, two multisets. Minimality fails without extra condition. Relative polygon gap contracts by factor <1/4. See research/MATTER-YHWH-PI-cycle1-20261202.md. RG-R v1.1: retrospective discovery does not downgrade descriptive structural rarity; search significance remains separate. Please include source and existing rarity tag when available.
