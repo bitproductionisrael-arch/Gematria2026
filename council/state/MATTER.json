@@ -325,6 +325,17 @@
       "failed": 0,
       "scope": "exact symmetric cycle absorption second raw moment",
       "commit": "4441539bd94dc83abd6b7f1601b08db8706add61"
+    },
+    {
+      "id": "MATTER-cycle-trap-survival-majorization-20261201",
+      "result": "PASS",
+      "checks": 775,
+      "report": "research/MATTER-cycle-trap-survival-majorization-20261201.md",
+      "findings": [
+        "walk range survival identity",
+        "majorization implies stochastic dominance at every time"
+      ],
+      "negative": "variance ordering not implied; physical experiment and global novelty pending"
     }
   ],
   "access_gaps": [
