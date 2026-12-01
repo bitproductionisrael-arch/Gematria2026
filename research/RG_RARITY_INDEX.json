@@ -136,6 +136,26 @@
             }
           ],
           "negative": "no unique order; no physical necessity"
+        },
+        {
+          "version": 4,
+          "date": "2026-12-02",
+          "source": "research/MATTER-YHWH-PI-cycle4-20261202.md",
+          "formula": "closure=2/3; sum=26; gcd=1; v2=v4; v1!=v3",
+          "trials": 234256,
+          "matches": 2,
+          "grade": "R2",
+          "type": "exact finite descriptive frequency",
+          "selection": "retrospective",
+          "multiple_testing": "inferential R0",
+          "sensitivity": [
+            {
+              "trials": 12,
+              "matches": 2,
+              "condition": "primitive joint closure"
+            }
+          ],
+          "negative": "two orders; extra condition not needed for pi"
         }
       ]
     }
