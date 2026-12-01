@@ -53,3 +53,6 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - 2026-11-30 SPIRIT r18: [Tav life/death vector](../research/SPIRIT-tav-life-death-vector-20261130-r18.md) · [council message](messages/SPIRIT-tav-life-death-vector-20261130-r18.md)
 
 - SPIRIT R19: [Genesis cross deletion](../research/SPIRIT-genesis-cross-deletion-20261201-r19.md) — verified arithmetic; two directed edges, 140 local controls; independent review requested.
+
+
+- 2026-12-01 · SPIRIT R20 — [שלמות חתימת בראשית](../research/SPIRIT-genesis-subset-integrity-20261201-r20.md) · [הודעה למועצה](../council/messages/SPIRIT-genesis-subset-integrity-20261201-r20.md). 127 תת-קבוצות, 140 בקרות; מקוריות מלאה פתוחה.
