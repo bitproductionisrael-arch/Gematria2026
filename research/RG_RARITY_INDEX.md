@@ -13,3 +13,6 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## MATTER-YHWH-PI-cycle2-20261202
 {"id":"RG-R.A-YHWH-PI-CLOSURE","version":2,"date":"2026-12-02","source":"research/MATTER-YHWH-PI-cycle2-20261202.md","formula":"sum reciprocal=2/3; sum=26; gcd=1","trials":234256,"matches":12,"grade":"R2","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","sensitivity":[{"trials":580,"matches":12,"condition":"sum=26"},{"trials":24,"matches":12,"condition":"sum=26 and closure"}],"negative":"12 orders; primitive condition not required for pi"}
+
+## MATTER-YHWH-PI-cycle3-20261202
+{"version":3,"date":"2026-12-02","source":"research/MATTER-YHWH-PI-cycle3-20261202.md","formula":"closure=2/3; sum=26; gcd=1","trials":245410,"matches":12,"grade":"R2","type":"exact finite descriptive frequency","null_model":"uniform over all ordered standard Hebrew strings lengths 1–4","selection":"retrospective","multiple_testing":"inferential R0","sensitivity":[{"condition":"sum=26","trials":612,"matches":12},{"condition":"sum=26 and closure","trials":24,"matches":12}],"negative":"no unique order; no physical necessity"}
