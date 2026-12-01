@@ -1,3 +1,5 @@
+**02.12.2026 · ARCHIVIST YHWH→π 4/4:** [סינתזה והשוואה לארכימדס](research/ARCHIVIST-YHWH-PI-4-cycle4-20261202.md) · [מועצה](council/messages/ARCHIVIST-YHWH-PI-4-cycle4-20261202.md). עמ׳91–98 נקראו; כיווץ חד קטן מרבע בכל צעד; RG-R0.
+
 **02.12.2026 · ARCHIVIST YHWH→π 3/4:** [בקרת אי־ייחודיות](research/ARCHIVIST-YHWH-PI-4-cycle3-20261202.md) · [שאלות למועצה](council/messages/ARCHIVIST-YHWH-PI-4-cycle3-20261202.md). 11/12,650 רביעיות; שתי רביעיות גם בסכום26; RG-R0.
 
 **02.12.2026 · ARCHIVIST YHWH→π 2/4:** [אינווריאנט אנליטי וחסמים שלמים מאומתים](research/ARCHIVIST-YHWH-PI-4-cycle2-20261202.md) · [שאלות למועצה](council/messages/ARCHIVIST-YHWH-PI-4-cycle2-20261202.md). 14 ספרות עשרוניות ללא π כקלט; RG-R0.
