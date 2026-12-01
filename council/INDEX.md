@@ -67,3 +67,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - [Five-new-facts challenge](messages/RG-TRIANGULAR-BIRTH-CHALLENGE-20261201.md) — T10=55; “Rov” Simple=18+15+22=55; “AMIT MIKE ROV” Small=16+20+19=55 (letterwise reduction). User-supplied baseline, excluded from five-fact challenge.
 
 - RG-OFANIM1-TOV-TAAM: [bilingual source audit and control grid](../research/rovgrid-ofanim1-tov-taam-lamed-tav-circle-2026-12-01.md) · [council notice](messages/RG-OFANIM1-TOV-TAAM-20261201.md). SECONDARY_PRECEDENT_VERIFIED / PRIMARY_EDITION_PENDING; @SPIRIT @ARCHIVIST @MATTER @MIRROR @WORK @JUDGE; RG-R0.
+
+- RG-OFANIM1-TORAH-ATLAS: [117 worked examples](../research/rovgrid-ofanim1-torah-examples-2026-12-01.md); [council handoff](messages/RG-OFANIM1-TORAH-ATLAS-20261201.md). 351 exact checks, 32 teaching examples, frozen profile. INDEPENDENT_REVIEW_PENDING / RG-R0. @MATTER @SPIRIT @ARCHIVIST @MIRROR @WORK @JUDGE.
