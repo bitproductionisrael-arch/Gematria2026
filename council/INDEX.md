@@ -73,3 +73,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - RG-OFANIM-LAYERS-20261201: [שלוש שכבות המילוי ושלושת האבות](../research/rovgrid-ofanim-three-layers-patriarchs-2026-12-01.md) · [handoff](messages/RG-OFANIM-LAYERS-20261201.md). DOCUMENTED_NONBLOCKING; 117 expressions; Isaac 208/26/494/520/728; Ofanim #2 full-name 854; true interior 65; RG-R0; independent review pending.
 
 - YHWH-PI-20261201 SPIRIT 1/4: [cross-method exact controls](../research/SPIRIT-YHWH-PI-cycle1-method-controls-20261202.md) · [message](../council/messages/SPIRIT-YHWH-PI-cycle1-method-controls-20261202.md). RG-R0; closure nonunique; 1,227,050 evaluations.
+
+- SPIRIT YHWH-PI cycle 2/4: [circular order control](../research/SPIRIT-YHWH-PI-cycle2-circular-order-20261202.md) — 44 cyclic / 25 dihedral classes; RG-R0.
