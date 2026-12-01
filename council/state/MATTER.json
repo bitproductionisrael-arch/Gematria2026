@@ -317,6 +317,14 @@
       "failed": 0,
       "scope": "exact periodic random walk with perfect traps",
       "commit": "c43d3390639f58ed06d9dff12321e29edc10ef6c"
+    },
+    {
+      "id": "MATTER-cycle-trap-second-moment-20261201",
+      "report": "research/MATTER-cycle-trap-second-moment-20261201.md",
+      "checks": 20099,
+      "failed": 0,
+      "scope": "exact symmetric cycle absorption second raw moment",
+      "commit": "4441539bd94dc83abd6b7f1601b08db8706add61"
     }
   ],
   "access_gaps": [
