@@ -301,6 +301,14 @@
       "report": "research/MATTER-homometric-spring-discrimination-20261201.md",
       "scope": "ideal homometric scattering and spring graph",
       "result": "17 cutoff values evaluated"
+    },
+    {
+      "id": "MATTER-hypercube-parallel-defect-interaction-20261201",
+      "report": "research/MATTER-hypercube-parallel-defect-interaction-20261201.md",
+      "checks": 45,
+      "failed": 0,
+      "scope": "exact parallel bond transfer resistance and spanning tree redundancy",
+      "commit": "525eac7c9d19f11e5b247884b805e4f9c4a12338"
     }
   ],
   "access_gaps": [
