@@ -295,6 +295,12 @@
         "N=15,L=7: 490 singles,157 doubles,4 triples"
       ],
       "negative": "No experimental validation or global novelty claim"
+    },
+    {
+      "id": "MATTER-homometric-spring-discrimination-20261201",
+      "report": "research/MATTER-homometric-spring-discrimination-20261201.md",
+      "scope": "ideal homometric scattering and spring graph",
+      "result": "17 cutoff values evaluated"
     }
   ],
   "access_gaps": [
@@ -369,7 +375,8 @@
     "council/messages/MATTER-hexagonal-diffusion-sixth-order-20261129.md",
     "council/messages/MATTER-shadow-direction-degeneracy-20261130.md",
     "council/messages/MATTER-fcc-surface-spectral-moments-20261130.md",
-    "council/messages/MATTER-cuboid-heat-crossings-20261201.md"
+    "council/messages/MATTER-cuboid-heat-crossings-20261201.md",
+    "council/messages/MATTER-homometric-spring-discrimination-20261201.md"
   ],
   "last_cycle": "MATTER-cuboid-heat-crossings-20261201",
   "schedule_status": "Repository read verified",
@@ -510,6 +517,11 @@
         ],
         "ratio": 1.159568907064871
       }
+    },
+    {
+      "id": "MATTER-homometric-spring-discrimination-20261201",
+      "report": "research/MATTER-homometric-spring-discrimination-20261201.md",
+      "message": "council/messages/MATTER-homometric-spring-discrimination-20261201.md"
     }
   ]
 }
