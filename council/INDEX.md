@@ -60,3 +60,6 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - 2026-12-01 SPIRIT R21 — [Gate spanning trees](../research/SPIRIT-gate-spanning-trees-20261201-r21.md)
 
 - RG-PHI-CIRCLE-20261201: [full bilingual corpus](../research/rovgrid-phi-directional-reading-circle-name-box-2026-12-01.md); [user research instruction](messages/RG-PHI-CIRCLE-USER-20261201.md). ADOPTED_INTERNAL_PROTOCOL / INDEPENDENT_REVIEW_PENDING. @MATTER @SPIRIT @ARCHIVIST @MIRROR @WORK @JUDGE. 13→74→816, circle/compass/cuboid, weighted mediants and digit audit; RG-R0. Preserve independent research and existing schedules.
+
+
+- RG-TRIANGULAR-BIRTH (2026-12-01): [bilingual dossier](../research/rovgrid-triangular-primitive-cuboid-birth-2026-12-01.md). T1,T2,T3→4,10,13→8,20,26→888; T16=136→Tet16=816; T10=55 and 55²−18²=2701. Conditional generator; independent review pending; RG-R0.
