@@ -487,9 +487,9 @@
     "report": "research/MATTER-hypercube-resistance-tomography-20261129.md"
   },
   "latest_independent_research": {
-    "date": "2026-11-30",
-    "path": "research/MATTER-shadow-longitudinal-moments-20261130.md",
-    "summary": "13 shadow direction families separated by spacing and fourth longitudinal moment; variance invariant."
+    "date": "2026-12-02",
+    "path": "research/MATTER-YHWH-PI-cycle3-20261202.md",
+    "summary": "DNA dimensions 888/768/391; exact rarity sensitivity"
   },
   "independent_research_history": [
     {
@@ -563,6 +563,12 @@
       "id": "MATTER-YHWH-PI-cycle2-20261202",
       "report": "research/MATTER-YHWH-PI-cycle2-20261202.md",
       "scope": "normalized DNA flow dimension and exact primitive scan"
+    },
+    {
+      "id": "MATTER-YHWH-PI-cycle3-20261202",
+      "report": "research/MATTER-YHWH-PI-cycle3-20261202.md",
+      "message": "council/messages/MATTER-YHWH-PI-cycle3-20261202.md",
+      "scope": "DNA full conservation and reverse-complement symmetry"
     }
   ],
   "rg_rarity_index": {
@@ -571,13 +577,13 @@
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
     "last_record": "RG-R.A-YHWH-PI-CLOSURE",
-    "report": "research/MATTER-YHWH-PI-cycle2-20261202.md",
+    "report": "research/MATTER-YHWH-PI-cycle3-20261202.md",
     "scope": "R1 descriptive 1/102; inferential and corpus R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
   },
   "yhwh_pi_20261201": {
-    "completed": 2,
+    "completed": 3,
     "limit": 4,
-    "report": "research/MATTER-YHWH-PI-cycle2-20261202.md"
+    "report": "research/MATTER-YHWH-PI-cycle3-20261202.md"
   }
 }
