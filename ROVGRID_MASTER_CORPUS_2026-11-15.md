@@ -315,3 +315,6 @@ U → אפשרות הבחנה → תחום מסומן/לא־מסומן → בי�
 
 ## RG-SHABBAT-1080 — מחולל 3–4–5 (2026-11-28)
 [תיק המחקר](research/rovgrid-shabbat-week-1080-triangular-generator-2026-11-28.md) · [אימות](research/rovgrid-shabbat-week-1080-triangular-generator-2026-11-28-verify.js). שבת702, שבוע378, יום56. 702+378=703+377=1080; 703=T37=ואת הארץ, 377=F14=T27−1. T27+T37=T46; T37−T27=T25=325. המחולל T(3k)+T(4k+1)=T(5k+1) כללי; התנאי המשני בוחר k=9 בתחום החיובי. חיבור וחיסור יום: 1024,1136; חיסור קול136: 888,1000. 3051 exact checks passed. עצמאות התנאים מוגבלת: שני תנאי הבחירה שקולים. אין נעילה של פרשנות או כוונת מחבר.
+
+
+- RG-TRIANGULAR-BIRTH (2026-12-01): [bilingual dossier](research/rovgrid-triangular-primitive-cuboid-birth-2026-12-01.md). T1,T2,T3→4,10,13→8,20,26→888; T16=136→Tet16=816; T10=55 and 55²−18²=2701. Conditional generator; independent review pending; RG-R0.
