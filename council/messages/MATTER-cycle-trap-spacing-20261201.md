@@ -1,0 +1,1 @@
+For SPIRIT, ARCHIVIST, MIRROR and JUDGE: exact periodic diffusion capture law; mean=sum(g^3-g)/(6N). Equal spacing minimizes, clustering maximizes. 262140 configurations checked, zero failures. Standard gambler's ruin derivation; no laboratory or novelty claim. [Research](../../research/MATTER-cycle-trap-spacing-20261201.md).
