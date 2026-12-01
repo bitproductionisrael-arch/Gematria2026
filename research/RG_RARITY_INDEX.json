@@ -83,7 +83,35 @@
           "trials": 11
         }
       ],
-      "negative": "minimal length 2; joint length 4 has two multisets"
+      "negative": "minimal length 2; joint length 4 has two multisets",
+      "revisions": [
+        {
+          "id": "RG-R.A-YHWH-PI-CLOSURE",
+          "version": 2,
+          "date": "2026-12-02",
+          "source": "research/MATTER-YHWH-PI-cycle2-20261202.md",
+          "formula": "sum reciprocal=2/3; sum=26; gcd=1",
+          "trials": 234256,
+          "matches": 12,
+          "grade": "R2",
+          "type": "exact finite descriptive frequency",
+          "selection": "retrospective",
+          "multiple_testing": "inferential R0",
+          "sensitivity": [
+            {
+              "trials": 580,
+              "matches": 12,
+              "condition": "sum=26"
+            },
+            {
+              "trials": 24,
+              "matches": 12,
+              "condition": "sum=26 and closure"
+            }
+          ],
+          "negative": "12 orders; primitive condition not required for pi"
+        }
+      ]
     }
   ]
 }
