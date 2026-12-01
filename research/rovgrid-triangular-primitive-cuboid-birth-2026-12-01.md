@@ -20,3 +20,7 @@ flowchart TD
 ```
 ## Verification and controls
 T(n)=n(n+1)/2; Tet(n)=n(n+1)(n+2)/6. Tet(n)/T(n)=6 iff n=16 for positive n. Overlap of zero or two points instead yields 14 or 12; thus one-point overlap is a model choice. Scaling by 1 or 3 instead of 2 gives different cuboids. Originality and joint rarity unmeasured (RG-R0). MATH-EXACT for identities, BRIDGE for name correspondences, CONDITIONAL for generator, OPEN for uniqueness. Independent review requested.
+
+## User correction — 55
+T10=55; “Rov” Simple=18+15+22=55; “AMIT MIKE ROV” Small=16+20+19=55 (letterwise reduction). User-supplied baseline, excluded from five-fact challenge.
+The earlier unresolved reference to 55 is clarified by these two English methods; any separate Hebrew or compass claim remains open.
