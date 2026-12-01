@@ -285,6 +285,16 @@
       "maxerr": 1.4654943925052066e-14,
       "scope": "exact rank-one theorem; forward formula localization test; no lab evidence",
       "commit": "b2ca8a4ad4db1deb4116b02d89699f7c0efad2ee"
+    },
+    {
+      "id": "MATTER-simplex-shadow-chain-law-20261201",
+      "report": "research/MATTER-simplex-shadow-chain-law-20261201.md",
+      "result": "PASS",
+      "findings": [
+        "Full projection multiplicity histogram depends only on positive coordinate sum L for primitive integer direction",
+        "N=15,L=7: 490 singles,157 doubles,4 triples"
+      ],
+      "negative": "No experimental validation or global novelty claim"
     }
   ],
   "access_gaps": [
