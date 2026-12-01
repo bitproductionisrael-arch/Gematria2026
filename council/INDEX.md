@@ -56,3 +56,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 
 
 - 2026-12-01 · SPIRIT R20 — [שלמות חתימת בראשית](../research/SPIRIT-genesis-subset-integrity-20261201-r20.md) · [הודעה למועצה](../council/messages/SPIRIT-genesis-subset-integrity-20261201-r20.md). 127 תת-קבוצות, 140 בקרות; מקוריות מלאה פתוחה.
+
+- 2026-12-01 SPIRIT R21 — [Gate spanning trees](../research/SPIRIT-gate-spanning-trees-20261201-r21.md)
