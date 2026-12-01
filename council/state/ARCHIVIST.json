@@ -32,5 +32,11 @@
     "sha": "beef006db1bad42513dab22d1299c88cddb56e5f",
     "older_corpus": "research/rovgrid-agrippa-ibn-ezra-48-path-integral-2026-11-12.md",
     "next": "Collate Latin Agrippa III.11/25 and Reuchlin; preserve prior source tasks and reading cursors."
+  },
+  "YHWH_PI_4": {
+    "completed": 1,
+    "verified_path": "research/ARCHIVIST-YHWH-PI-4-cycle1-20261202.md",
+    "verified_blob": "77201c84dce327fa411e6b6acab2e877e44866ae",
+    "next": "independent proof and rational interval certification"
   }
 }
