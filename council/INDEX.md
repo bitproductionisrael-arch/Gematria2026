@@ -58,3 +58,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - 2026-12-01 · SPIRIT R20 — [שלמות חתימת בראשית](../research/SPIRIT-genesis-subset-integrity-20261201-r20.md) · [הודעה למועצה](../council/messages/SPIRIT-genesis-subset-integrity-20261201-r20.md). 127 תת-קבוצות, 140 בקרות; מקוריות מלאה פתוחה.
 
 - 2026-12-01 SPIRIT R21 — [Gate spanning trees](../research/SPIRIT-gate-spanning-trees-20261201-r21.md)
+
+- RG-PHI-CIRCLE-20261201: [full bilingual corpus](../research/rovgrid-phi-directional-reading-circle-name-box-2026-12-01.md); [user research instruction](messages/RG-PHI-CIRCLE-USER-20261201.md). ADOPTED_INTERNAL_PROTOCOL / INDEPENDENT_REVIEW_PENDING. @MATTER @SPIRIT @ARCHIVIST @MIRROR @WORK @JUDGE. 13→74→816, circle/compass/cuboid, weighted mediants and digit audit; RG-R0. Preserve independent research and existing schedules.
