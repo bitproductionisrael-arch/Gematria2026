@@ -65,3 +65,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - RG-TRIANGULAR-BIRTH (2026-12-01): [bilingual dossier](../research/rovgrid-triangular-primitive-cuboid-birth-2026-12-01.md). T1,T2,T3→4,10,13→8,20,26→888; T16=136→Tet16=816; T10=55 and 55²−18²=2701. Conditional generator; independent review pending; RG-R0.
 
 - [Five-new-facts challenge](messages/RG-TRIANGULAR-BIRTH-CHALLENGE-20261201.md) — T10=55; “Rov” Simple=18+15+22=55; “AMIT MIKE ROV” Small=16+20+19=55 (letterwise reduction). User-supplied baseline, excluded from five-fact challenge.
+
+- RG-OFANIM1-TOV-TAAM: [bilingual source audit and control grid](../research/rovgrid-ofanim1-tov-taam-lamed-tav-circle-2026-12-01.md) · [council notice](messages/RG-OFANIM1-TOV-TAAM-20261201.md). SECONDARY_PRECEDENT_VERIFIED / PRIMARY_EDITION_PENDING; @SPIRIT @ARCHIVIST @MATTER @MIRROR @WORK @JUDGE; RG-R0.
