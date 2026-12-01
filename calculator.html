@@ -597,6 +597,9 @@ const MILUI_NAMES_VAV_TU={
 // Genesis 1:1: Talmudic 5476 = 74²; standard 5506 (+10 per Tav, 3 Tav letters).
 const MILUI_NAMES_TALMUDIC={...MILUI_NAMES_VAV_TU,'ו':'ויו'};
 const MILUI_NAMES={...MILUI_NAMES_TALMUDIC,'ת':'תיו'};
+const OFANIM1_NAMES=Object.freeze({...MILUI_NAMES_TALMUDIC,'ת':'תאו'});
+const HE_OFANIM1={},HE_OFANIM1_SUB={};
+for(const ch of Object.keys(HE_VAL)){const base=FINAL_TO_BASE[ch]||ch;const name=OFANIM1_NAMES[base];if(!name)continue;const hidden=name.slice(1);HE_OFANIM1_SUB[ch]=hidden;HE_OFANIM1[ch]=Array.from(hidden).reduce((n,c)=>n+(HE_VAL[c]||HE_VAL[FINAL_TO_BASE[c]]||0),0);}
 // Alfin is the standard 22-letter spelling with ONE substitution: ו→ואו instead of ו→ויו.
 // Independent written-form calculation: ו=ואו, ת=תו; current Milui Alfin uses ו=ואו, ת=תיו.
 const MILUI_NAMES_ALFIN={...MILUI_NAMES,'ו':'ואו'};
@@ -756,6 +759,7 @@ const METHODS={
   {key:'albamOrdinal',cat:'cipher',name:'אלב״ם סדרי',map:HE_ALBAM_ORD,sub:HE_ALBAM_LETTER,aliasNote:'אות אלב״ם → ערך סדרי'},
   {key:'avgad',cat:'cipher',name:'אבג״ד / AVGaD',map:HE_AVGAD,sub:HE_AVGAD_LETTER},
   {key:'ayak',cat:'cipher',name:'אי״ק בכ״ר / AIQ BKR',map:HE_AYAK,sub:HE_AYAK_LETTER,family:HE_CHAMBER},
+  {key:'ofanim1',cat:'cipher',name:'אופנים#1',map:HE_OFANIM1,sub:HE_OFANIM1_SUB},
   {key:'kidmi',cat:'base',name:'מספר קדמי / Kidmi',map:HE_KIDMI},
   {key:'peratiOrdinal',cat:'base',name:'פרטי סדרי / Hebrew Perati — Ordinal²',map:HE_PERATI_ORD,perati:true,research:true},
   {key:'perati',cat:'base',name:'מספר פרטי / Perati (Regular²)',map:HE_PERATI,perati:true},
@@ -1300,6 +1304,7 @@ const METHOD_BOOK_DOCS={
  'el:greekMilui2Standard':{plain:'מילוי דמילוי יווני רגיל',original:'Recursive 2-step Greek letter names + isopsephy',status:'modern',history:'מיישמים את אותה החלפה יוונית פעמיים על כל אות בטקסט ואז מסכמים בערכי איזופספיה רגילה. הרחבה מחקרית מפורשת, בנפרד ממילוי חד־שלבי של המחבר.',formula:'Α → ΑΛΦΑ → שמות כל אחת מאותיות ΑΛΦΑ → סכום רגיל.'},
  'el:greekMilui2Ordinal':{plain:'מילוי דמילוי יווני סדרי',original:'Recursive 2-step Greek letter names + Greek ordinal 24',status:'modern',history:'מיישמים מילוי יווני פעמיים ומחשבים את האותיות שהתקבלו בסדרי 1–24. אין לבלבל עם 2704 המצוטט כמילוי חד־שלבי.',formula:'אות → שמה → שמות כל אותיות השם → סכום מיקומים 1–24.'},
   'he:miluiPelia':{plain:'מילוי פליאה',original:'ספר הפליאה · פרק ט׳ · 27 כתיבי אותיות',status:'traditional',history:'מילוי שמות האותיות לפי הרשימה המפורשת של 27 השמות בספר הפליאה, פרק ט׳: 22 אותיות יסוד וחמש סופיות. ג→גמל, ח→חת, ט→טת, פ→פה, ו→ואו, ת→תיו. הסופיות ך/ם/ן/ף/ץ נכתבות כמו אות הבסיס כ/מ/נ/פ/צ. שיטה עצמאית שאינה מחליפה את שאר המילויים.',formula:'מקור: ספר הפליאה/ט בוויקיטקסט. רשימת 27 השמות: אלף בית גמל דלת הא ואו זין חת טת יוד כף כף למד מם מם נון נון סמך עין פה פה צדי צדי קוף ריש שין תיו. ערך כל אות הוא סכום הגימטריה הרגילה של כתיב שמה.'},
+  'he:ofanim1':{plain:'אופנים#1',original:'Ofanim #1',status:'modern',history:'שיטת ROVGRID: אותיות המילוי הנסתרות בלבד, בפרופיל תלמודי עם תאו. המקור ההיסטורי לשילוב עדיין בבדיקה.',formula:'מילוי פחות הכרחית; ו=ויו, ת=תאו; סופיות בערך רגיל.'},
   'he:miluiLegacy':{plain:'מילוי אלפין (ואו)',original:'Milui Alfin (Vav spelled ואו)',status:'mixed',history:'במחשבון: כמו המילוי הרגיל בכל האותיות, מלבד ו→ואו במקום ו→ויו. ת נשארת תיו, ה נשארת הא. בקבלה ו=ואו משתתפת בשמות ס״ג (עם ה=הי) ומ״ה (עם ה=הא); שם מ״ה במילוי אלפין הוא יוד הא ואו הא = 45. מילוי יודין מלא של יהוה הוא יוד הי ויו הי = 72, ולכן המילוי הרגיל באתר, יוד הא ויו הא = 54, אינו שם ע״ב. מקורות: מפתחי חכמת אמת כג, כללי התחלת החכמה ג:י.',formula:'אלפין(טקסט) = מילוי רגיל(טקסט) − 9 × מספר הופעות ו; יהוה=45; עמית מייק רוב=1887; בראשית א:א=5497.'},
   'he:milui':{plain:'מילוי רגיל',original:'RovGrid standard letter-name Milui · Tav=תיו',status:'modern',history:'ברירת המחדל המחקרית באתר: ו→ויו, ה→הא, ת→תיו, מ/ם→מם. בראשית א:א = 5506. זו אינה צורת יודין ע״ב (72) של יהוה, כי ה נכתבת הא ולא הי: יהוה כאן = 54. מילוי אלפין (ואו) משנה רק ו לואו, ולכן יהוה = 45.',formula:'בראשית א:א: 5506. תיו=416 לעומת תו=406, ובפסוק שלוש ת.'},
   'he:miluiTalmudic':{plain:'מילוי תלמודי',original:'Talmudic letter-name Milui · Tav=תו',status:'modern',history:'הפרופיל המחקרי המקורי לפסוק הראשון: ו→ויו, ת→תו, מ/ם→מם. בראשית א:א = 5476 = 74². שיטה נפרדת מן המילוי הרגיל.',formula:'בראשית א:א = 5476 = 74². תו=406 לעומת תיו=416 במילוי הרגיל.'},
@@ -2728,6 +2733,7 @@ document.getElementById('saveView').addEventListener('click',async()=>{if(state.
 if(new URLSearchParams(location.search).has('selftest')){
 console.assert(['pi','phi','root3','root5','inv37'].every(key=>calculate('אור','he',METHODS.he.find(m=>m.key==='homePower_'+key)).total===9),'HomePower אור five mappings all 9');
 function T(text,script,key){const m=METHODS[script].find(x=>x.key===key);return calculate(text,script,m).total}
+for(const [word,expected] of [['עמית',117],['מייק',146],['רוב',736],['עמית מייק רוב',999],['משיח',520],['שלום',160],['ישוע',146],['קול',146],['את',117],['ישראל',534],['בלייז',534],['גלגל',248]])console.assert(T(word,'he','ofanim1')===expected,'Ofanim #1 '+word);
 console.assert(FINAL_ORDER.map(ch=>HE_ORD_FINAL[ch]).join(',')==='23,24,25,26,27'&&HE_ORDER.every(ch=>HE_ORD_FINAL[ch]===HE_ORD[ch]),'Final Ordinal extends ordinal to 27 forms without changing base letters');
  console.assert(T('אלף','he','finalOrdinal')===39&&T('אלף','he','ordinal')===30,'Final Ordinal Alef 39; ordinary ordinal 30');
  console.assert(T('בראשית','he','finalOrdinal')===76&&T('בראשית ברא אלהים את השמים ואת הארץ','he','finalOrdinal')===329&&T('בראשית ברא אלהים את השמים ואת הארץ','he','ordinal')===298,'Final Ordinal Genesis 76 / 329; ordinary ordinal 298');
