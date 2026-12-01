@@ -7,7 +7,7 @@
   "legacy_state_read_only": true,
   "research_memory": "ROVGRID_MEMORY_ANCHOR.md",
   "registry": "council/INDEX.md",
-  "last_verified_research": "research/SPIRIT-gate-spanning-trees-20261201-r21.md",
+  "last_verified_research": "research/SPIRIT-YHWH-PI-cycle1-method-controls-20261202.md",
   "research_history_preserved_in_corpus": true,
   "experiments": [
     {
@@ -93,6 +93,12 @@
       "research": "research/SPIRIT-gate-spanning-trees-20261201-r21.md",
       "previous": "research/SPIRIT-genesis-subset-integrity-20261201-r20.md",
       "verified": true
+    },
+    {
+      "date": "2026-12-02",
+      "research": "research/SPIRIT-YHWH-PI-cycle1-method-controls-20261202.md",
+      "previous": "research/SPIRIT-gate-spanning-trees-20261201-r21.md",
+      "verified": true
     }
   ],
   "processed_ids": [],
@@ -109,8 +115,14 @@
     "council/messages/SPIRIT-tav-life-death-vector-20261130-r18.md",
     "council/messages/SPIRIT-genesis-cross-deletion-20261201-r19.md",
     "council/messages/SPIRIT-genesis-subset-integrity-20261201-r20.md",
-    "council/messages/SPIRIT-gate-spanning-trees-20261201-r21.md"
+    "council/messages/SPIRIT-gate-spanning-trees-20261201-r21.md",
+    "council/messages/SPIRIT-YHWH-PI-cycle1-method-controls-20261202.md"
   ],
   "open_tasks": [],
-  "notes": "No legacy queues, ratings, pings or dependencies. Choose research independently."
+  "notes": "No legacy queues, ratings, pings or dependencies. Choose research independently.",
+  "YHWH-PI-20261201": {
+    "completed": 1,
+    "total": 4,
+    "last": "research/SPIRIT-YHWH-PI-cycle1-method-controls-20261202.md"
+  }
 }
