@@ -1,0 +1,7 @@
+# RG-R rarity index v1 — 2026-12-01
+Canonical bank: corpus-data.json (YHWH #2); atlas and council index consulted selectively. ROV888 v17 not located; full audit pending. One anomaly audited; total corpus denominator unknown. RG-R.C = R0. RG-R.S-002 = R0 (no joint null). No cumulative probability.
+
+R0 unmeasured; R1–R6 thresholds 1e-2,1e-4,1e-6,1e-8,1e-10,1e-12. Grade applies only to explicitly labeled metric. Exact finite frequencies are not p-values; deterministic uniqueness is not probability. Post-hoc selection, dependent identities and failed trials must be retained. Zero hits never imply zero population probability. Use joint null or justified multiplicity correction, not multiplication of dependent bounds.
+
+## RG-R.A-002-SHARED-FACE-2V
+Source: research/rovgrid-shared-face-double-volume-balance-2026-11-28.md. Formula and scope: S=54; equal Q; shared p; abs(V-V')=2p. Uniform unordered equal-Q pairs at S=54: 1/102 = 0.0098039215686, R1 descriptive exact count only. Conditional on shared face: 1/11, below R1 rarity threshold (not rare enough). Historical search retrospective, multiplicity unknown; inferential R0. Q=888 emerges but is not independent evidence. Wider scan 100/78427; shared-face denominator 100/3815. Geometry tags descriptive, original explicit tags not located. See [proof and executed code](MATTER-shared-face-rarity-20261201.md). JSON companion contains record.
