@@ -309,7 +309,20 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 @media(max-width:820px){.forms-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.forms-grid{grid-template-columns:minmax(0,1fr)}.form-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}.homepower-map-digits{font-size:19px}.homepower-map-tiles{grid-template-columns:repeat(auto-fill,minmax(67px,1fr))}}
 
-.rg-method-label{display:inline-flex;align-items:center;gap:5px;max-width:100%;vertical-align:middle}.rg-method-label>span{min-width:0;overflow-wrap:anywhere}.rg-method-icon{width:25px;height:25px;flex:0 0 25px;object-fit:contain;vertical-align:middle}.method-btn .mn .rg-method-label{display:flex}.multi-detail-card .rg-method-icon{width:30px;height:30px;flex-basis:30px}</style>
+.rg-method-label{display:inline-flex;align-items:center;gap:5px;max-width:100%;vertical-align:middle}.rg-method-label>span{min-width:0;overflow-wrap:anywhere}.rg-method-icon{width:25px;height:25px;flex:0 0 25px;object-fit:contain;vertical-align:middle}.multi-detail-card .rg-method-icon{width:30px;height:30px;flex-basis:30px}
+/* Method picker: stable two-column cards; icons belong to exports and detail cards. */
+#methodGrid{grid-auto-rows:minmax(82px,max-content);align-items:stretch;align-content:start}
+#methodGrid>.method-btn{display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;gap:4px;min-width:0;min-height:82px;height:auto;overflow:hidden;text-align:start;padding:7px 9px}
+#methodGrid>.method-btn>.mn{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;max-height:2.6em;min-width:0;font-size:11px;line-height:1.3;overflow-wrap:anywhere;flex:0 0 auto}
+#methodGrid>.method-btn>.mv{min-width:0;max-width:100%;flex:0 0 auto;margin:0;font-size:23px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:900px){
+ #methodGrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(82px,max-content);max-height:190px;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
+ #methodGrid>.method-btn>.mn{font-size:11px}
+ #methodGrid>.method-btn>.mv{font-size:20px}
+}
+.multi-detail-card .rg-method-label{display:flex;min-width:0;align-items:flex-start}
+.multi-detail-card .rg-method-label>span{min-width:0;white-space:normal;overflow-wrap:break-word}
+</style>
 <style>
 /* Distinct letter permutations · independent operator, not additive gematria */
 .permutation-panel{display:none;overflow:auto;height:100%;padding:12px 14px;background:radial-gradient(circle at 0% 0%,rgba(216,173,85,.075),transparent 42%),#0c131c;border:1px solid #394455;border-radius:16px}
@@ -2176,7 +2189,7 @@ function permutationMethodButtonHtml(){
  return '<button class="method-btn permutation-method-btn '+(permutationSelected?'active':'')+'" data-tone="cipher" data-permutation-open="1" aria-pressed="'+permutationSelected+'"><div class="mn">'+L('פקטוריאל · תמורות אותיות','Factorial · Letter Permutations')+'</div><div class="mv">'+result+'</div></button>';
 }
 
-function renderResults(){if(parseWordEquation(document.getElementById('q').value)!==null)permutationSelected=false;ensureSelection();const cats=categories();document.getElementById('categoryTabs').innerHTML=cats.map(c=>`<button data-cat="${c}" class="${state.category===c?'active':''}">${categoryUiName(c)}</button>`).join('');const group=current.results.filter(r=>r.method.cat===state.category);if(current.script==='en'&&state.category==='base'){const rank=['agrippa','ordinal','pythagorean','regular'];const score=r=>rank.includes(r.method.key)?rank.indexOf(r.method.key):99;group.sort((a,b)=>score(a)-score(b))}document.getElementById('methodGrid').innerHTML=group.map(r=>`<button class="method-btn ${state.selectedMethods.includes(r.method.key)?'active':''}" data-tone="${methodVisualFamily(r.method)}" data-method="${r.method.key}"><div class="mn">${rgMethodLabel(r.method,methodUiName(r.method),current.script)}${r.method.aliasNote?`<div class="tiny" style="margin-top:2px;opacity:.7">${esc(r.method.aliasNote)}</div>`:''}</div><div class="mv">${esc(resultExactDisplay(r))}</div></button>`).join('')+(state.category==='ops'?permutationMethodButtonHtml():'');const sel=document.getElementById('mobileMethod');sel.innerHTML=current.results.map(r=>`<option value="${r.method.key}" ${r.method.key===state.methodKey?'selected':''}>${esc(methodUiName(r.method))} = ${esc(resultExactDisplay(r))}</option>`).join('');
+function renderResults(){if(parseWordEquation(document.getElementById('q').value)!==null)permutationSelected=false;ensureSelection();const cats=categories();document.getElementById('categoryTabs').innerHTML=cats.map(c=>`<button data-cat="${c}" class="${state.category===c?'active':''}">${categoryUiName(c)}</button>`).join('');const group=current.results.filter(r=>r.method.cat===state.category);if(current.script==='en'&&state.category==='base'){const rank=['agrippa','ordinal','pythagorean','regular'];const score=r=>rank.includes(r.method.key)?rank.indexOf(r.method.key):99;group.sort((a,b)=>score(a)-score(b))}document.getElementById('methodGrid').innerHTML=group.map(r=>`<button class="method-btn ${state.selectedMethods.includes(r.method.key)?'active':''}" data-tone="${methodVisualFamily(r.method)}" data-method="${r.method.key}"><div class="mn">${esc(methodUiName(r.method))}${r.method.aliasNote?`<div class="tiny" style="margin-top:2px;opacity:.7">${esc(r.method.aliasNote)}</div>`:''}</div><div class="mv">${esc(resultExactDisplay(r))}</div></button>`).join('')+(state.category==='ops'?permutationMethodButtonHtml():'');const sel=document.getElementById('mobileMethod');sel.innerHTML=current.results.map(r=>`<option value="${r.method.key}" ${r.method.key===state.methodKey?'selected':''}>${esc(methodUiName(r.method))} = ${esc(resultExactDisplay(r))}</option>`).join('');
  const selected=selectedResults();const pane=document.getElementById('detailPane');pane.classList.remove('multi-mode','permutation-mode');if(selected.length||permutationSelected){renderMultiDetails(selected);return}const r=methodByKey(state.methodKey);if(!r)return;state.methodKey=r.method.key;state.word=Math.min(state.word,Math.max(0,r.words.length-1));document.getElementById('detailName').innerHTML=rgMethodLabel(r.method,methodUiName(r.method),current.script);document.getElementById('detailHint').textContent=r.letterDivision&&r.exactFraction?('שבר מדויק: '+r.exactFraction+' · מחזור בסוגריים · אופרטור מחקר'):r.method.aliasNote?r.method.aliasNote:(r.method.research?'אופרטור מחקר — נשמר בנפרד משיטות מסורתיות':'');document.getElementById('detailValue').textContent=resultExactDisplay(r);document.getElementById('detailBadges').innerHTML=badgesFor(r.total);const a=analyzeNumber(r.total);document.getElementById('detailStats').innerHTML=a?[kv('φ(n) (מספר הזרים ל-n)',fmt(a.phi)),kv('τ(n) (מספר כל המחלקים)',fmt(a.tau)),kv('Prime/Composite',a.prime?`Prime #${a.primeIndex}`:`Composite #${a.compositeIndex??'—'}`),kv('Factors',fmtFactors(a.factors)),kv('rad(n) (מכפלת הראשוניים השונים)',fmt(a.rad)),kv('Digital root',fmt(a.root)),kv('Forms',(a.forms.concat(a.binom).slice(0,2).join(' · ')||'—')),kv('Corpus',corpusHits(r.total).map(x=>x.label).slice(0,1).join('')||'—')].join(''):'';document.getElementById('wordLabel').textContent=r.words.length?`${state.word+1}/${r.words.length} · ${r.words[state.word].raw}`:'אין מילים';document.getElementById('wordBreak').textContent=wordDescription(r,state.word)}
 
 function renderNumber(){ensureSelection();const src=document.getElementById('numSource');src.innerHTML=current.results.map(r=>`<option value="${r.method.key}" ${r.method.key===state.numKey?'selected':''}>${esc(r.method.name)} = ${esc(resultExactDisplay(r))}</option>`).join('');const r=methodByKey(state.numKey);if(!r)return;const a=analyzeNumber(r.total);document.getElementById('numHeadline').textContent=resultExactDisplay(r);if(!a){for(const id of ['numCore','numDiv','numIndex','numDigits'])document.getElementById(id).innerHTML='';return;}
@@ -2513,7 +2526,21 @@ function drawDomSnapshot(root,ctx,scale){
   if(tag==='IMG'&&el.classList.contains('rg-method-icon')){if(el.complete&&el.naturalWidth)ctx.drawImage(el,x,y,w,h);continue}
   const interactive=/^(BUTTON|SELECT|INPUT|TEXTAREA)$/.test(tag);
   const hasElementKids=el.children&&el.children.length>0;
-  if((interactive&&!el.querySelector('.rg-method-label'))||(!hasElementKids && !/^(SCRIPT|STYLE|SVG|PATH|CANVAS|IMG)$/.test(tag))) drawTextBox(ctx,el,cs,x,y,w,h);
+  if((interactive&&!el.querySelector('.rg-method-label')&&!el.matches('#methodGrid>.method-btn'))||(!hasElementKids && !/^(SCRIPT|STYLE|SVG|PATH|CANVAS|IMG)$/.test(tag))) drawTextBox(ctx,el,cs,x,y,w,h);
+  if(el.matches('#methodGrid>.method-btn[data-method]')){
+   const method=METHODS[current.script]?.find(m=>m.key===el.dataset.method);
+   const value=el.querySelector('.mv'),vr=value?.getBoundingClientRect();
+   if(vr&&method&&vr.width>=70){
+    const size=Math.min(20,vr.height),rtl=cs.direction==='rtl';
+    const valueStyle=getComputedStyle(value);ctx.save();ctx.font=canvasFont(valueStyle);
+    const textWidth=ctx.measureText(elementText(value)).width;ctx.restore();
+    if(vr.width-textWidth>=size+8){
+     const iconX=rtl?vr.right-rr.left-size:vr.left-rr.left;
+     const iconY=vr.top-rr.top+(vr.height-size)/2;
+     if(iconX>=x&&iconX+size<=x+w&&iconY>=y&&iconY+size<=y+h)rgDrawIcon(ctx,method,current.script,iconX,iconY,size);
+    }
+   }
+  }
  }
 }
 async function savePanelAsPng(el,name){
