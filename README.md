@@ -634,3 +634,6 @@ Repository initialized for the Gematria HTML app.
 
 
 - 29.11.2026 — רחל, יוסף, אחר: [מחקר](research/SPIRIT-rachel-joseph-acher-20261129.md). 52+156=208; 520+156=676; אחר−אחד=196; עלי עין−יוסף=84 (תוקן: עלי=110, עין=130; הקישור ל־8² בוטל). דרש בנפרד מפשט.
+
+
+- RG-TRIANGULAR-BIRTH (2026-12-01): [bilingual dossier](research/rovgrid-triangular-primitive-cuboid-birth-2026-12-01.md). T1,T2,T3→4,10,13→8,20,26→888; T16=136→Tet16=816; T10=55 and 55²−18²=2701. Conditional generator; independent review pending; RG-R0.
