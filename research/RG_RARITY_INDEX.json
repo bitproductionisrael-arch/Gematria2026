@@ -1,9 +1,9 @@
 {
-  "version": 1,
+  "version": "1.1",
   "date": "2026-12-01",
   "corpus_grade": "R0",
   "coverage": {
-    "audited": 1,
+    "audited": 2,
     "total": null
   },
   "families": [
@@ -53,6 +53,37 @@
         }
       ],
       "negative": "not unique across sums; no population inference"
+    },
+    {
+      "id": "RG-R.A-YHWH-PI-CLOSURE",
+      "version": 1,
+      "date": "2026-12-02",
+      "source": "research/MATTER-YHWH-PI-cycle1-20261202.md",
+      "formula": "sum(1/v)=2/3",
+      "geometry": [
+        "regular hexagon"
+      ],
+      "null_model": "uniform ordered length-four strings over 22 standard Hebrew values",
+      "trials": 234256,
+      "matches": 173,
+      "grade": "R1",
+      "type": "exact finite descriptive frequency",
+      "selection": "retrospective",
+      "multiple_testing": "inferential R0",
+      "sensitivity": [
+        {
+          "condition": "also sum=26",
+          "matches": 24,
+          "trials": 234256,
+          "grade": "R1"
+        },
+        {
+          "condition": "unordered closure multisets",
+          "matches": 2,
+          "trials": 11
+        }
+      ],
+      "negative": "minimal length 2; joint length 4 has two multisets"
     }
   ]
 }
