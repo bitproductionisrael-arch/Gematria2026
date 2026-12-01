@@ -9,3 +9,7 @@ Source: research/rovgrid-shared-face-double-volume-balance-2026-11-28.md. Formul
 ## RG-R.A-YHWH-PI-CLOSURE
 {"id":"RG-R.A-YHWH-PI-CLOSURE","version":1,"date":"2026-12-02","source":"research/MATTER-YHWH-PI-cycle1-20261202.md","formula":"sum(1/v)=2/3","geometry":["regular hexagon"],"null_model":"uniform ordered length-four strings over 22 standard Hebrew values","trials":234256,"matches":173,"grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","sensitivity":[{"condition":"also sum=26","matches":24,"trials":234256,"grade":"R1"},{"condition":"unordered closure multisets","matches":2,"trials":11}],"negative":"minimal length 2; joint length 4 has two multisets"}
 Structural rarity is independent of retrospective discovery; search significance remains separately R0. No multiplication of dependent events.
+
+
+## MATTER-YHWH-PI-cycle2-20261202
+{"id":"RG-R.A-YHWH-PI-CLOSURE","version":2,"date":"2026-12-02","source":"research/MATTER-YHWH-PI-cycle2-20261202.md","formula":"sum reciprocal=2/3; sum=26; gcd=1","trials":234256,"matches":12,"grade":"R2","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","sensitivity":[{"trials":580,"matches":12,"condition":"sum=26"},{"trials":24,"matches":12,"condition":"sum=26 and closure"}],"negative":"12 orders; primitive condition not required for pi"}
