@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "corpus_grade": "R0",
+  "coverage": {
+    "audited": 1,
+    "total": null
+  },
+  "families": [
+    {
+      "id": "RG-R.S-002",
+      "grade": "R0"
+    }
+  ],
+  "records": [
+    {
+      "id": "RG-R.A-002-SHARED-FACE-2V",
+      "version": 1,
+      "date": "2026-12-01",
+      "source": "research/rovgrid-shared-face-double-volume-balance-2026-11-28.md",
+      "family": "RG-R.S-002",
+      "geometry": [
+        "cuboid",
+        "equal e1/e2",
+        "shared face"
+      ],
+      "original_tags_status": "not explicitly labeled in source",
+      "formula": "S=54; equal Q; shared p; abs(V-V')=2p",
+      "null_model": "uniform unordered distinct equal-Q pairs of sorted positive integer triples at fixed S=54",
+      "trials": 102,
+      "matches": 1,
+      "exact_fraction": "1/102",
+      "value": 0.00980392156862745,
+      "grade": "R1",
+      "type": "exact finite descriptive frequency",
+      "selection": "retrospective",
+      "multiple_testing": "unknown historical search; adjusted inferential bound R0; no multiplication with Q=888 or other dependent identities",
+      "sensitivity": [
+        {
+          "domain": "shared-face pairs at S=54",
+          "matches": 1,
+          "trials": 11
+        },
+        {
+          "domain": "equal-Q pairs pooled S=3..200",
+          "matches": 100,
+          "trials": 78427
+        },
+        {
+          "domain": "shared-face pairs pooled S=3..200",
+          "matches": 100,
+          "trials": 3815
+        }
+      ],
+      "negative": "not unique across sums; no population inference"
+    }
+  ]
+}
