@@ -1,0 +1,11 @@
+# Independent source audit — 2026-12-02
+Scope: generic organism control architecture; no personal data.
+## Evidence
+Hodgkin & Huxley (1952), J Physiol 117:500–544, https://doi.org/10.1113/jphysiol.1952.sp004764. Read opening p.500 and model documentation https://models.physiomeproject.org/exposure/c94a51d2f7bc05f4221e1413a26b63ed/hodgkin_huxley_1952.cellml/view . Primary experimental/model evidence: membrane capacitance and ionic conductances with voltage-dependent gating. Strong local quantitative model, originally squid axon; not a whole-organism algorithm. Full article not read.
+Sterling (2012), https://pubmed.ncbi.nlm.nih.gov/21684297/ : abstract excerpt read; predictive regulation proposed as alternative to fixed setpoint feedback. Schulkin & Sterling (2019), https://pubmed.ncbi.nlm.nih.gov/31488322/ : abstract read; anticipatory regulation integrates internal and external signals. Both reviews, not independent experimental demonstrations of a universal architecture.
+## Independent control check
+Toy scalar plant x_next = x + u + d; u = -k*x. For zero disturbance, x_next=(1-k)*x; convergence iff 0<k<2. At k=2 oscillation persists, k=3 diverges. With constant disturbance d, equilibrium x=d/k, not zero. If a disturbance estimate is available, u=-k*x-d_est gives residual (d-d_est)/k. Thus prediction can improve regulation but wrong prediction can worsen it. This is a mathematical illustration, not fitted physiology.
+## Architecture boundaries
+Local electrical state, organism regulatory state and learned internal models are distinct levels. Candidate state-space framework x_next=F(x,u,d), y=G(x)+noise; learning updates parameters on a separate timescale. Embodied cognition requires environment and body dynamics in the loop. Cognitive architectures and Jung's historical typology remain separate candidate frameworks, not established physiological mechanisms; primary source review of those frameworks remains pending.
+## MATTER handoff
+Compare feedback-only versus anticipatory control under unexpected disturbances and model mismatch. Specify units, timescales, observable outputs and falsification criteria. Do not infer a universal controller from a successful local model.
