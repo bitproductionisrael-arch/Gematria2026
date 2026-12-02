@@ -19,3 +19,7 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## MATTER-YHWH-PI-cycle4-20261202
 {"version":4,"date":"2026-12-02","source":"research/MATTER-YHWH-PI-cycle4-20261202.md","formula":"closure=2/3; sum=26; gcd=1; v2=v4; v1!=v3","trials":234256,"matches":2,"grade":"R2","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","sensitivity":[{"trials":12,"matches":2,"condition":"primitive joint closure"}],"negative":"two orders; extra condition not needed for pi"}
+
+
+## RG-R.A-002-RESIDUE136
+{"id":"RG-R.A-002-RESIDUE136","version":1,"date":"2026-12-02","source":"research/MATTER-DNA-quotient-information-20261202.md","family":"RG-R.S-002","geometry":["cuboid","face residues"],"formula":"sorted(ab mod 136,ac mod 136,bc mod 136)=(24,72,112)","null_model":"uniform sorted positive integer triples summing to 54","trials":243,"matches":1,"exact_fraction":"1/243","grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"unknown; inferential R0; dependent on cuboid family","sensitivity":[{"condition":"Q=888","trials":2,"matches":1}],"negative":"no global uniqueness or biological inference"}
