@@ -3,7 +3,7 @@
   "date": "2026-12-01",
   "corpus_grade": "R0",
   "coverage": {
-    "audited": 2,
+    "audited": 3,
     "total": null
   },
   "families": [
@@ -158,6 +158,34 @@
           "negative": "two orders; extra condition not needed for pi"
         }
       ]
+    },
+    {
+      "id": "RG-R.A-002-RESIDUE136",
+      "version": 1,
+      "date": "2026-12-02",
+      "source": "research/MATTER-DNA-quotient-information-20261202.md",
+      "family": "RG-R.S-002",
+      "geometry": [
+        "cuboid",
+        "face residues"
+      ],
+      "formula": "sorted(ab mod 136,ac mod 136,bc mod 136)=(24,72,112)",
+      "null_model": "uniform sorted positive integer triples summing to 54",
+      "trials": 243,
+      "matches": 1,
+      "exact_fraction": "1/243",
+      "grade": "R1",
+      "type": "exact finite descriptive frequency",
+      "selection": "retrospective",
+      "multiple_testing": "unknown; inferential R0; dependent on cuboid family",
+      "sensitivity": [
+        {
+          "condition": "Q=888",
+          "trials": 2,
+          "matches": 1
+        }
+      ],
+      "negative": "no global uniqueness or biological inference"
     }
   ]
 }
