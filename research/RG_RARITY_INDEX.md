@@ -34,3 +34,7 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## Shell overlap audit
 {"id":"RG-R.A-TRIANGULAR-PYRAMIDAL","version":1,"date":"2026-12-02","source":"research/MATTER-shell-triangular-audit-20261202.md","formula":"8P_n+1 square; P_n=n(n+1)(2n+1)/6","trials":100000,"matches":4,"grade":"R2","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","sensitivity":[{"trials":7,"matches":3,"condition":"first seven shells","grade":"none"}]}
+
+
+## RG-R.A-002-PROJECTION-VARIANCE
+{"id":"RG-R.A-002-PROJECTION-VARIANCE","version":1,"date":"2026-12-03","source":"research/MATTER-isotropic-projection-variance-20261203.md","family":"RG-R.S-002","formula":"S=54,Q=888,D=(ab)^2+(ac)^2+(bc)^2=339264","null_model":"uniform sorted positive integer triples summing to 54","trials":243,"matches":1,"exact_fraction":"1/243","grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0; D=Q²−2SV, equivalent to volume at fixed S,Q; do not multiply with moment or residue selectors","sensitivity":[{"condition":"Q=888","trials":2,"matches":1}],"original_tags_status":"not verified","negative":"not independent evidence; no laboratory validation"}
