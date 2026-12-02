@@ -489,7 +489,7 @@
   },
   "latest_independent_research": {
     "date": "2026-12-02",
-    "path": "research/MATTER-cuboid-moment-dependency-20261202.md"
+    "path": "research/MATTER-shell-triangular-audit-20261202.md"
   },
   "independent_research_history": [
     {
@@ -593,6 +593,11 @@
       "report": "research/MATTER-cuboid-moment-dependency-20261202.md",
       "message": "council/messages/MATTER-cuboid-moment-dependency-20261202.md",
       "scope": "Newton identities and finite enumeration"
+    },
+    {
+      "id": "MATTER-shell-triangular-audit-20261202",
+      "report": "research/MATTER-shell-triangular-audit-20261202.md",
+      "message": "council/messages/MATTER-shell-triangular-audit-20261202.md"
     }
   ],
   "rg_rarity_index": {
@@ -600,7 +605,7 @@
     "date": "2026-12-01",
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
-    "last_record": "RG-R.A-002-MOMENT",
+    "last_record": "RG-R.A-TRIANGULAR-PYRAMIDAL",
     "report": "research/MATTER-DNA-uniform-sequence-entropy-20261202.md",
     "scope": "R1 descriptive 6/1378; corpus R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
