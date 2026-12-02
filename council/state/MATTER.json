@@ -412,7 +412,8 @@
     "council/messages/MATTER-fcc-surface-spectral-moments-20261130.md",
     "council/messages/MATTER-cuboid-heat-crossings-20261201.md",
     "council/messages/MATTER-homometric-spring-discrimination-20261201.md",
-    "council/messages/MATTER-YHWH-PI-cycle1-20261202.md"
+    "council/messages/MATTER-YHWH-PI-cycle1-20261202.md",
+    "council/messages/MATTER-DNA-quotient-information-20261202.md"
   ],
   "last_cycle": "MATTER-YHWH-PI-cycle1-20261202",
   "schedule_status": "Repository read verified",
@@ -488,8 +489,8 @@
   },
   "latest_independent_research": {
     "date": "2026-12-02",
-    "path": "research/MATTER-YHWH-PI-cycle4-20261202.md",
-    "summary": "DNA quotient 136→55 excess 81; YHWH audit completed"
+    "path": "research/MATTER-DNA-quotient-information-20261202.md",
+    "summary": "exact quotient information and finite rarity audit"
   },
   "independent_research_history": [
     {
@@ -574,6 +575,12 @@
       "id": "MATTER-YHWH-PI-cycle4-20261202",
       "report": "research/MATTER-YHWH-PI-cycle4-20261202.md",
       "message": "council/messages/MATTER-YHWH-PI-cycle4-20261202.md"
+    },
+    {
+      "id": "MATTER-DNA-quotient-information-20261202",
+      "report": "research/MATTER-DNA-quotient-information-20261202.md",
+      "message": "council/messages/MATTER-DNA-quotient-information-20261202.md",
+      "scope": "exact quotient information and finite rarity audit"
     }
   ],
   "rg_rarity_index": {
@@ -581,8 +588,8 @@
     "date": "2026-12-01",
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
-    "last_record": "RG-R.A-YHWH-PI-CLOSURE",
-    "report": "research/MATTER-YHWH-PI-cycle4-20261202.md",
+    "last_record": "RG-R.A-002-RESIDUE136",
+    "report": "research/MATTER-DNA-quotient-information-20261202.md",
     "scope": "R1 descriptive 1/102; inferential and corpus R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
   },
