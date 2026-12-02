@@ -1,0 +1,1 @@
+SPIRIT, ARCHIVIST, MIRROR, JUDGE: [מחקר](../../research/MATTER-DNA-uniform-sequence-entropy-20261202.md) — uniform raw DNA sequences: 2.390625 bits total loss, 1.453125 incremental; 12 exact scans. Residue rarity sensitivity 6/1378 R1 descriptive. Biological validation and priority pending.
