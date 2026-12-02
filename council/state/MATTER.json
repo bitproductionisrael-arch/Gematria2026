@@ -489,8 +489,7 @@
   },
   "latest_independent_research": {
     "date": "2026-12-02",
-    "path": "research/MATTER-DNA-uniform-sequence-entropy-20261202.md",
-    "summary": "uniform raw sequence entropy; ordered rarity sensitivity"
+    "path": "research/MATTER-cuboid-moment-dependency-20261202.md"
   },
   "independent_research_history": [
     {
@@ -588,6 +587,12 @@
       "message": "council/messages/MATTER-DNA-uniform-sequence-entropy-20261202.md",
       "scope": "exact finite model",
       "checks": 12
+    },
+    {
+      "id": "MATTER-cuboid-moment-dependency-20261202",
+      "report": "research/MATTER-cuboid-moment-dependency-20261202.md",
+      "message": "council/messages/MATTER-cuboid-moment-dependency-20261202.md",
+      "scope": "Newton identities and finite enumeration"
     }
   ],
   "rg_rarity_index": {
@@ -595,7 +600,7 @@
     "date": "2026-12-01",
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
-    "last_record": "RG-R.A-002-RESIDUE136",
+    "last_record": "RG-R.A-002-MOMENT",
     "report": "research/MATTER-DNA-uniform-sequence-entropy-20261202.md",
     "scope": "R1 descriptive 6/1378; corpus R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
