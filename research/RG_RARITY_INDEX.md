@@ -26,3 +26,7 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## RG-R.A-002-RESIDUE136 v2 — ordered sensitivity
 {"version":2,"date":"2026-12-02","source":"research/MATTER-DNA-uniform-sequence-entropy-20261202.md","condition":"ordered positive integer triples summing to 54","trials":1378,"matches":6,"exact_fraction":"6/1378","grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","sensitivity":[{"condition":"Q=888","trials":12,"matches":6}]}
+
+
+## Moment dependency audit
+{"id":"RG-R.A-002-MOMENT","version":1,"date":"2026-12-02","source":"research/MATTER-cuboid-moment-dependency-20261202.md","formula":"S=54; p2=1140 iff Q=888","trials":243,"matches":2,"grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","dependency":"same event as Q=888; not independent"}
