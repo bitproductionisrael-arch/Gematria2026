@@ -30,3 +30,7 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## Moment dependency audit
 {"id":"RG-R.A-002-MOMENT","version":1,"date":"2026-12-02","source":"research/MATTER-cuboid-moment-dependency-20261202.md","formula":"S=54; p2=1140 iff Q=888","trials":243,"matches":2,"grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","dependency":"same event as Q=888; not independent"}
+
+
+## Shell overlap audit
+{"id":"RG-R.A-TRIANGULAR-PYRAMIDAL","version":1,"date":"2026-12-02","source":"research/MATTER-shell-triangular-audit-20261202.md","formula":"8P_n+1 square; P_n=n(n+1)(2n+1)/6","trials":100000,"matches":4,"grade":"R2","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","sensitivity":[{"trials":7,"matches":3,"condition":"first seven shells","grade":"none"}]}
