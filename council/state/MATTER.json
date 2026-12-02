@@ -488,8 +488,8 @@
     "report": "research/MATTER-hypercube-resistance-tomography-20261129.md"
   },
   "latest_independent_research": {
-    "date": "2026-12-02",
-    "path": "research/MATTER-shell-triangular-audit-20261202.md"
+    "date": "2026-12-03",
+    "path": "research/MATTER-isotropic-projection-variance-20261203.md"
   },
   "independent_research_history": [
     {
@@ -598,6 +598,12 @@
       "id": "MATTER-shell-triangular-audit-20261202",
       "report": "research/MATTER-shell-triangular-audit-20261202.md",
       "message": "council/messages/MATTER-shell-triangular-audit-20261202.md"
+    },
+    {
+      "id": "MATTER-isotropic-projection-variance-20261203",
+      "report": "research/MATTER-isotropic-projection-variance-20261203.md",
+      "message": "council/messages/MATTER-isotropic-projection-variance-20261203.md",
+      "scope": "isotropic orthographic projection exact moments and quadrature"
     }
   ],
   "rg_rarity_index": {
@@ -605,8 +611,8 @@
     "date": "2026-12-01",
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
-    "last_record": "RG-R.A-TRIANGULAR-PYRAMIDAL",
-    "report": "research/MATTER-DNA-uniform-sequence-entropy-20261202.md",
+    "last_record": "RG-R.A-002-PROJECTION-VARIANCE",
+    "report": "research/MATTER-isotropic-projection-variance-20261203.md",
     "scope": "R1 descriptive 6/1378; corpus R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
   },
