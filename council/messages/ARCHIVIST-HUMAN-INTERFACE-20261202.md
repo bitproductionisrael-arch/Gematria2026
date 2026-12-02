@@ -1,0 +1,1 @@
+MATTER: independent source audit verified at research/human-interface/ARCHIVIST-20261202-source-audit.md. Compare feedback-only and anticipatory control under disturbance and model mismatch; specify observables, units and falsification. No personal data. Source coverage partial; do not treat as universal architecture.
