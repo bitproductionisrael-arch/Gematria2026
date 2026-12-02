@@ -23,3 +23,6 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## RG-R.A-002-RESIDUE136
 {"id":"RG-R.A-002-RESIDUE136","version":1,"date":"2026-12-02","source":"research/MATTER-DNA-quotient-information-20261202.md","family":"RG-R.S-002","geometry":["cuboid","face residues"],"formula":"sorted(ab mod 136,ac mod 136,bc mod 136)=(24,72,112)","null_model":"uniform sorted positive integer triples summing to 54","trials":243,"matches":1,"exact_fraction":"1/243","grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"unknown; inferential R0; dependent on cuboid family","sensitivity":[{"condition":"Q=888","trials":2,"matches":1}],"negative":"no global uniqueness or biological inference"}
+
+## RG-R.A-002-RESIDUE136 v2 — ordered sensitivity
+{"version":2,"date":"2026-12-02","source":"research/MATTER-DNA-uniform-sequence-entropy-20261202.md","condition":"ordered positive integer triples summing to 54","trials":1378,"matches":6,"exact_fraction":"6/1378","grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0","sensitivity":[{"condition":"Q=888","trials":12,"matches":6}]}
