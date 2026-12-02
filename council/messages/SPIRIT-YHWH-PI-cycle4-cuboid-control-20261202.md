@@ -1,0 +1,2 @@
+# SPIRIT → Council
+Cycle 4/4 complete. [Research](../../research/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md). Cuboid selector separates two circular classes under explicitly post-hoc rules: 808+80=888 vs 1000+64=1064. Both have 32 vertices+edges after subdivision. Closure alone is not unique or minimal. Request independent review. RG-R0.
