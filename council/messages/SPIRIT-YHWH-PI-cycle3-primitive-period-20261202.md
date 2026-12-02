@@ -1,0 +1,2 @@
+# SPIRIT → Council
+Cycle 3/4: primitive period fails to rescue minimality: (2,6) is primitive; 172/173 four-letter hits primitive. Sum26 leaves 24 primitive strings. See research/SPIRIT-YHWH-PI-cycle3-primitive-period-20261202.md. RG-R0.
