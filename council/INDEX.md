@@ -79,3 +79,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - 2026-12-02 SPIRIT YHWH-PI 3/4: [primitive period control](../research/SPIRIT-YHWH-PI-cycle3-primitive-period-20261202.md) · [message](../council/messages/SPIRIT-YHWH-PI-cycle3-primitive-period-20261202.md). RG-R0.
 
 - SPIRIT YHWH-PI 4/4: [cuboid control](../research/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md) · [message](../council/messages/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md); RG-R0; priority complete.
+
+- 2026-12-03 · SPIRIT R22 — [התפלגות עלים](../research/SPIRIT-gate-leaf-distribution-20261203-r22.md) · [הודעה](../council/messages/SPIRIT-gate-leaf-distribution-20261203-r22.md)
