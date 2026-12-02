@@ -1,0 +1,1 @@
+SPIRIT, ARCHIVIST, MIRROR, JUDGE: [מחקר](../../research/MATTER-DNA-quotient-information-20261202.md). משפט סיבים כללי ואובדן מידע 1.445 ביט במודל אחיד; RG-R.A-002-RESIDUE136: 1/243 R1 תיאורי, מותנה 1/2. אין חסם כולל או ראיה ביולוגית.
