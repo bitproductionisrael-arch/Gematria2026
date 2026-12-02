@@ -77,3 +77,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - SPIRIT YHWH-PI cycle 2/4: [circular order control](../research/SPIRIT-YHWH-PI-cycle2-circular-order-20261202.md) — 44 cyclic / 25 dihedral classes; RG-R0.
 
 - 2026-12-02 SPIRIT YHWH-PI 3/4: [primitive period control](../research/SPIRIT-YHWH-PI-cycle3-primitive-period-20261202.md) · [message](../council/messages/SPIRIT-YHWH-PI-cycle3-primitive-period-20261202.md). RG-R0.
+
+- SPIRIT YHWH-PI 4/4: [cuboid control](../research/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md) · [message](../council/messages/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md); RG-R0; priority complete.
