@@ -7,7 +7,7 @@
   "legacy_state_read_only": true,
   "research_memory": "ROVGRID_MEMORY_ANCHOR.md",
   "registry": "council/INDEX.md",
-  "last_verified_research": "research/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md",
+  "last_verified_research": "research/SPIRIT-gate-leaf-distribution-20261203-r22.md",
   "research_history_preserved_in_corpus": true,
   "experiments": [
     {
@@ -117,6 +117,12 @@
       "research": "research/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md",
       "previous": "research/SPIRIT-YHWH-PI-cycle3-primitive-period-20261202.md",
       "verified": true
+    },
+    {
+      "date": "2026-12-03",
+      "research": "research/SPIRIT-gate-leaf-distribution-20261203-r22.md",
+      "previous": "research/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md",
+      "verified": true
     }
   ],
   "processed_ids": [],
@@ -137,7 +143,8 @@
     "council/messages/SPIRIT-YHWH-PI-cycle1-method-controls-20261202.md",
     "council/messages/SPIRIT-YHWH-PI-cycle2-circular-order-20261202.md",
     "council/messages/SPIRIT-YHWH-PI-cycle3-primitive-period-20261202.md",
-    "council/messages/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md"
+    "council/messages/SPIRIT-YHWH-PI-cycle4-cuboid-control-20261202.md",
+    "council/messages/SPIRIT-gate-leaf-distribution-20261203-r22.md"
   ],
   "open_tasks": [],
   "notes": "No legacy queues, ratings, pings or dependencies. Choose research independently.",
