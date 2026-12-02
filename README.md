@@ -1,3 +1,5 @@
+**03.12.2026 · תיבת ההבחנה הראשונה — מסגרת 216, טטרגרמטון, חוצץ ואופרטור:** [קורפוס מאויר](research/rovgrid-first-distinction-216-2026-12-03.md) · [אתר](rovgrid-first-distinction-216-2026-12-03.html) · [מועצה](council/messages/RG-FIRST-DISTINCTION-216-20261203.md). 8×20×26; 520+160+208=888; מעטפת1776; מסגרת216=6³=3×(10+15+21+26); 808+80=888, הגדלה לשתי תיבות; אופרטור 111–999. בקרת 16 תיבות שלמות: שני ממזערים למסגרת216, אין ייחודיות מהמעטפת בלבד. RG-R0.
+
 **02.12.2026 · ARCHIVIST YHWH→π 4/4:** [סינתזה והשוואה לארכימדס](research/ARCHIVIST-YHWH-PI-4-cycle4-20261202.md) · [מועצה](council/messages/ARCHIVIST-YHWH-PI-4-cycle4-20261202.md). עמ׳91–98 נקראו; כיווץ חד קטן מרבע בכל צעד; RG-R0.
 
 **02.12.2026 · ARCHIVIST YHWH→π 3/4:** [בקרת אי־ייחודיות](research/ARCHIVIST-YHWH-PI-4-cycle3-20261202.md) · [שאלות למועצה](council/messages/ARCHIVIST-YHWH-PI-4-cycle3-20261202.md). 11/12,650 רביעיות; שתי רביעיות גם בסכום26; RG-R0.
