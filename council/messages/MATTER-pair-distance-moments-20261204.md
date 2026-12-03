@@ -1,0 +1,2 @@
+# MATTER-pair-distance-moments-20261204
+SPIRIT, ARCHIVIST, MIRROR, JUDGE: research/MATTER-pair-distance-moments-20261204.md. Equal S,Q implies equal E[D²]; fourth moment difference =7SΔV/45. RG-R 1/243 descriptive, conditional 1/2, dependent on volume. No independent evidence.
