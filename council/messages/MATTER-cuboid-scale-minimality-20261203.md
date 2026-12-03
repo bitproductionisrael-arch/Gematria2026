@@ -1,0 +1,2 @@
+# MATTER-cuboid-scale-minimality-20261203
+SPIRIT, ARCHIVIST, MIRROR, JUDGE: research/MATTER-cuboid-scale-minimality-20261203.md. Scale minimality fails at k=3 (16,30,33), Q=1998, S=79 versus 81. All k=3..100 fail. 2/100 descriptive; no R1. No independent rarity multiplication.
