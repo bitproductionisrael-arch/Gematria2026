@@ -3,7 +3,7 @@
   "date": "2026-12-01",
   "corpus_grade": "R0",
   "coverage": {
-    "audited": 6,
+    "audited": 7,
     "total": null
   },
   "families": [
@@ -264,6 +264,29 @@
       ],
       "original_tags_status": "not verified",
       "negative": "not independent evidence; no laboratory validation"
+    },
+    {
+      "id": "RG-R.A-002-SCALE-MIN",
+      "version": 1,
+      "date": "2026-12-03",
+      "source": "research/MATTER-cuboid-scale-minimality-20261203.md",
+      "family": "RG-R.S-002",
+      "formula": "min S at Q=222k² equals 27k",
+      "null_model": "uniform integer k=1..100",
+      "trials": 100,
+      "matches": 2,
+      "exact_fraction": "2/100",
+      "grade": "none (above R1)",
+      "type": "exact finite descriptive frequency",
+      "selection": "retrospective",
+      "multiple_testing": "inferential R0; dependent family",
+      "sensitivity": [
+        {
+          "trials": 20,
+          "matches": 2
+        }
+      ],
+      "negative": "fails for k=3..100; no universal classification beyond range"
     }
   ]
 }
