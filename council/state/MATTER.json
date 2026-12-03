@@ -489,7 +489,7 @@
   },
   "latest_independent_research": {
     "date": "2026-12-03",
-    "path": "research/MATTER-isotropic-projection-variance-20261203.md"
+    "path": "research/MATTER-cuboid-scale-minimality-20261203.md"
   },
   "independent_research_history": [
     {
@@ -604,6 +604,12 @@
       "report": "research/MATTER-isotropic-projection-variance-20261203.md",
       "message": "council/messages/MATTER-isotropic-projection-variance-20261203.md",
       "scope": "isotropic orthographic projection exact moments and quadrature"
+    },
+    {
+      "id": "MATTER-cuboid-scale-minimality-20261203",
+      "report": "research/MATTER-cuboid-scale-minimality-20261203.md",
+      "message": "council/messages/MATTER-cuboid-scale-minimality-20261203.md",
+      "scope": "exact scale minimality scan 1..100"
     }
   ],
   "rg_rarity_index": {
@@ -611,9 +617,9 @@
     "date": "2026-12-01",
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
-    "last_record": "RG-R.A-002-PROJECTION-VARIANCE",
-    "report": "research/MATTER-isotropic-projection-variance-20261203.md",
-    "scope": "R1 descriptive 6/1378; corpus R0",
+    "last_record": "RG-R.A-002-SCALE-MIN",
+    "report": "research/MATTER-cuboid-scale-minimality-20261203.md",
+    "scope": "2/100 descriptive; corpus R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
   },
   "yhwh_pi_20261201": {
