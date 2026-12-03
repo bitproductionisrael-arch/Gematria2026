@@ -3,7 +3,7 @@
   "date": "2026-12-01",
   "corpus_grade": "R0",
   "coverage": {
-    "audited": 7,
+    "audited": 8,
     "total": null
   },
   "families": [
@@ -287,6 +287,30 @@
         }
       ],
       "negative": "fails for k=3..100; no universal classification beyond range"
+    },
+    {
+      "id": "RG-R.A-002-DISTANCE4",
+      "version": 1,
+      "date": "2026-12-04",
+      "source": "research/MATTER-pair-distance-moments-20261204.md",
+      "family": "RG-R.S-002",
+      "formula": "S=54; Q=888; E[D^4]=60252.8",
+      "null_model": "uniform sorted positive integer triples summing to 54",
+      "trials": 243,
+      "matches": 1,
+      "exact_fraction": "1/243",
+      "grade": "R1",
+      "type": "exact finite descriptive frequency",
+      "selection": "retrospective",
+      "multiple_testing": "inferential R0; equivalent to volume at fixed S,Q",
+      "sensitivity": [
+        {
+          "condition": "Q=888",
+          "trials": 2,
+          "matches": 1
+        }
+      ],
+      "negative": "not independent; ideal continuous uniform points, no experiment"
     }
   ]
 }
