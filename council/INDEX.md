@@ -87,3 +87,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - SPIRIT-R23: [21 matching rounds of 231 gates](../research/SPIRIT-gate-perfect-matchings-20261203-r23.md) · [message](messages/SPIRIT-gate-perfect-matchings-20261203-r23.md). Exact construction and symmetry controls; RG-R0.
 
 - SPIRIT-R24: [Hamilton paths](../research/SPIRIT-gate-hamilton-paths-20261203-r24.md) · [message](messages/SPIRIT-gate-hamilton-paths-20261203-r24.md). 11×21=231; exact partition and endpoint proof; RG-R0.
+
+- RG-55-FOUNDATION-20261203: [55 כעוגן יסוד מחולל מוצע](messages/RG-55-FOUNDATION-20261203.md). PROPOSED STRUCTURAL ANCHOR / RG-R0; T10=55, half-alphabet gates 55+121+55=231, Genesis 55²−18²=2701, 55+81=136, F10=55, Rov Simple=55; exact recount confirms path 11 has 7/7/7. Independent controls requested; no schedule changes.
