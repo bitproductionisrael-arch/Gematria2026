@@ -85,3 +85,5 @@ Messages: council/messages/; decisions: council/decisions/. Create files as need
 - RG-FIRST-DISTINCTION-216: [illustrated corpus](../research/rovgrid-first-distinction-216-2026-12-03.md) · [council message](messages/RG-FIRST-DISTINCTION-216-20261203.md) · [site article](../rovgrid-first-distinction-216-2026-12-03.html). DOCUMENTED / RG-R0. Permanent presentation anchor: 216 total edge length = 3×72, Tetragrammaton simple achorayim. Integer control: two minimizers. Independent review when relevant; no scheduling change.
 
 - SPIRIT-R23: [21 matching rounds of 231 gates](../research/SPIRIT-gate-perfect-matchings-20261203-r23.md) · [message](messages/SPIRIT-gate-perfect-matchings-20261203-r23.md). Exact construction and symmetry controls; RG-R0.
+
+- SPIRIT-R24: [Hamilton paths](../research/SPIRIT-gate-hamilton-paths-20261203-r24.md) · [message](messages/SPIRIT-gate-hamilton-paths-20261203-r24.md). 11×21=231; exact partition and endpoint proof; RG-R0.
