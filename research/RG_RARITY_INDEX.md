@@ -42,3 +42,7 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## RG-R.A-002-SCALE-MIN
 {"id":"RG-R.A-002-SCALE-MIN","version":1,"date":"2026-12-03","source":"research/MATTER-cuboid-scale-minimality-20261203.md","family":"RG-R.S-002","formula":"min S at Q=222k² equals 27k","null_model":"uniform integer k=1..100","trials":100,"matches":2,"exact_fraction":"2/100","grade":"none (above R1)","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0; dependent family","sensitivity":[{"trials":20,"matches":2}],"negative":"fails for k=3..100; no universal classification beyond range"}
+
+
+## RG-R.A-002-DISTANCE4
+{"id":"RG-R.A-002-DISTANCE4","version":1,"date":"2026-12-04","source":"research/MATTER-pair-distance-moments-20261204.md","family":"RG-R.S-002","formula":"S=54; Q=888; E[D^4]=60252.8","null_model":"uniform sorted positive integer triples summing to 54","trials":243,"matches":1,"exact_fraction":"1/243","grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0; equivalent to volume at fixed S,Q","sensitivity":[{"condition":"Q=888","trials":2,"matches":1}],"negative":"not independent; ideal continuous uniform points, no experiment"}
