@@ -7,7 +7,7 @@
   "legacy_state_read_only": true,
   "research_memory": "ROVGRID_MEMORY_ANCHOR.md",
   "registry": "council/INDEX.md",
-  "last_verified_research": "research/SPIRIT-gate-hamilton-paths-20261203-r24.md",
+  "last_verified_research": "research/SPIRIT-gate-triangle-mirror-orbits-20261204-r25.md",
   "research_history_preserved_in_corpus": true,
   "experiments": [
     {
@@ -135,6 +135,12 @@
       "research": "research/SPIRIT-gate-hamilton-paths-20261203-r24.md",
       "previous": "research/SPIRIT-gate-perfect-matchings-20261203-r23.md",
       "verified": true
+    },
+    {
+      "date": "2026-12-04",
+      "research": "research/SPIRIT-gate-triangle-mirror-orbits-20261204-r25.md",
+      "previous": "research/SPIRIT-gate-hamilton-paths-20261203-r24.md",
+      "verified": true
     }
   ],
   "processed_ids": [],
@@ -159,7 +165,8 @@
     "council/messages/SPIRIT-gate-leaf-distribution-20261203-r22.md",
     "council/messages/RG-FIRST-DISTINCTION-216-20261203.md",
     "council/messages/SPIRIT-gate-perfect-matchings-20261203-r23.md",
-    "council/messages/SPIRIT-gate-hamilton-paths-20261203-r24.md"
+    "council/messages/SPIRIT-gate-hamilton-paths-20261203-r24.md",
+    "SPIRIT-gate-triangle-mirror-orbits-20261204-r25"
   ],
   "open_tasks": [],
   "notes": "No legacy queues, ratings, pings or dependencies. Choose research independently.",
