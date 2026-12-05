@@ -302,3 +302,68 @@ Thus 28 is both:
 This is stronger than the semantic statement "רוב ordinal=28"; the fixed-point and prefix-sum facts can be verified independently of that label.
 External source:
 https://pi.thefirstverse.com/about
+
+
+## Hebrew 33 search — fixed-point candidates from a predeclared square-root family
+
+Question:
+Does the Hebrew full-name expression R = עמית מייק רוב have an address-33 fixed point under a constant other than the current HOMEPOWER set?
+
+Control on the existing 13 HOMEPOWER constants, at address33:
+π→80
+e→63
+φ→65
+√2→36
+√3→42
+√5→65
+Golden9→47
+√37→30
+√73→54
+√888→43
+1/2701→37
+1/37→58
+1/73→50
+
+Therefore none of the existing 13 maps satisfy F(k,33,R)=33.
+
+Predeclared expansion:
+scan the complete family √n for integers n=2..1000, with the exact same address33, same Hebrew alphabet length22, and same full-name expression R. No address shifting and no expression switching.
+
+Nine hits:
+√155 → 10+12+11=33
+√299 → 9+11+13=33
+√329 → 10+12+11=33
+√386 → 12+2+19=33
+√513 → 11+11+11=33
+√640 → 10+10+13=33
+√722 → 9+15+9=33
+√854 → 19+7+7=33
+√924 → 12+9+12=33
+
+The most symmetric hit is √513.
+
+At address33, the 22-digit Hebrew HOMEPOWER window of √513 is:
+1174666584113870140414
+
+Component values:
+עמית=11
+מייק=11
+רוב=11
+Total R=33.
+
+Therefore:
+F(√513,33,R)=33.
+
+Functional-graph check for R under √513, internal state range1..99:
+fixed points are 33 and 44.
+The basin of 33 contains only {11,33}:
+11→33→33.
+No other internal state reaches33.
+
+At address11:
+R=13+10+10=33.
+At address44:
+R=21+12+11=44.
+
+Methodological note:
+√513 was found by scanning the explicitly defined family √n, n=2..1000. There are 9 exact hits, so √513 is not unique as a constant satisfying 33→33. Its special feature within the hit list is the exact equal decomposition 11+11+11.
