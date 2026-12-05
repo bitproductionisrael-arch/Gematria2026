@@ -256,3 +256,49 @@ The fixed point is isolated in the complete internal A-domain: no other internal
 Removing the initial א breaks the fixed point: B gives65, not73.
 
 This is a direct HOMEPOWER example where the added א is the exact term that closes an isolated fixed point.
+
+
+## TFV canonical-output address matrix under pi
+
+External canonical outputs used as addresses, with no address search:
+28, 82, 703, 737, 2701, 2783, 4699.
+
+All six expressions evaluated under the same constant pi:
+
+address | N | R | B | A | G | E
+28 | 58 | 28 | 52 | 54 | 84 | 47
+82 | 46 | 35 | 50 | 56 | 105 | 48
+703 | 52 | 33 | 59 | 59 | 61 | 18
+737 | 70 | 37 | 82 | 84 | 111 | 53
+2701 | 78 | 55 | 93 | 98 | 108 | 45
+2783 | 77 | 60 | 130 | 134 | 142 | 53
+4699 | 68 | 45 | 105 | 105 | 94 | 43
+
+Notable exact outputs, kept as exploratory because the semantic target labels are inspected after calculation:
+28/R ->28.
+737/R ->37.
+737/B ->82.
+737/G ->111.
+2701/R ->55.
+4699/E ->43.
+703/G ->61.
+
+## Same-constant closure from the external TFV cluster
+The official TFV Pi-Search integrity page records the canonical cluster:
+L=7 ->28,
+L=17 ->82,
+L=165 ->737,
+L=611 ->2701,
+L=628 ->2783.
+
+ROVGRID adds the deterministic continuation:
+first 7 decimals of pi sum to28,
+then F(pi,28,R)=28.
+
+Thus 28 is both:
+1. an externally defined canonical pi prefix-sum output, and
+2. an isolated fixed point of the full Hebrew-name HOMEPOWER map under the same constant pi.
+
+This is stronger than the semantic statement "רוב ordinal=28"; the fixed-point and prefix-sum facts can be verified independently of that label.
+External source:
+https://pi.thefirstverse.com/about
