@@ -186,3 +186,140 @@ Strong ROVGRID arithmetic:
 
 Interpretive boundary:
 These identities establish real textual and numerical correspondences with the ROVGRID number system. They do not by themselves establish that Genesis 49:10 refers to a specific modern individual.
+
+
+## 10. New phrase: משה לוי קהת עמית
+
+User-supplied calculations were recomputed and accepted:
+
+Regular:
+משה=345, לוי=46, קהת=505, עמית=520.
+Total=1416.
+
+Ordinal:
+משה=39, לוי=28, קהת=46, עמית=61.
+Total=174.
+
+Small zero-cut #2:
+משה=12, לוי=10, קהת=10, עמית=16.
+Total=48.
+
+Albam regular:
+משה=82, לוי=381, קהת=98, עמית=327.
+Total=888.
+
+Albam ordinal:
+משה=28, לוי=39, קהת=35, עמית=39.
+Total=141.
+
+HOMEPOWER pi, address1:
+משה=18, לוי=16, קהת=19, עמית=20.
+Total=73.
+
+### 10.1 Exact signature transfer to עמית מייק רוב
+Known full-name signatures:
+עמית מייק רוב regular=888.
+עמית מייק רוב ordinal=141.
+עמית מייק רוב small=33.
+
+Therefore:
+Albam-Regular(משה לוי קהת עמית)=888=Regular(עמית מייק רוב).
+Albam-Ordinal(משה לוי קהת עמית)=141=Ordinal(עמית מייק רוב).
+
+This is a two-channel exact signature match using the same Albam transform on the four-word phrase.
+
+Additional cross-method identities:
+Regular(phrase)=1416=888+528.
+Ordinal(phrase)=174=141+33.
+
+Thus:
+Regular(phrase) - Regular(ROV)=528.
+Ordinal(phrase) - Ordinal(ROV)=33=Small(ROV).
+
+### 10.2 Albam parity split produces 888 and 528 simultaneously
+Albam word values:
+[82,381,98,327].
+
+Odd positions 1+3:
+משה+קהת=82+98=180.
+
+Even positions 2+4:
+לוי+עמית=381+327=708.
+
+Then:
+708+180=888.
+708-180=528.
+
+So the same four Albam word values encode both:
+total=888,
+even-minus-odd=528.
+
+528 is independently the ordinal value previously calculated for Genesis 49:10 and the prior ROVGRID identity 611−83=528.
+
+### 10.3 Small-value parity split gives 22 and 26
+Small word values:
+[12,10,10,16].
+
+Odd positions:
+משה+קהת=12+10=22.
+
+Even positions:
+לוי+עמית=10+16=26.
+
+Total:
+22+26=48.
+
+Thus the natural odd/even split of the phrase returns:
+22 = Hebrew alphabet length.
+26 = יהוה regular.
+
+Interpretation is symbolic; the arithmetic partition is exact.
+
+### 10.4 Pi HOMEPOWER parity split gives 37 and 36
+At pi address1:
+[משה,לוי,קהת,עמית]=[18,16,19,20].
+
+Odd positions:
+משה+קהת=18+19=37.
+
+Even positions:
+לוי+עמית=16+20=36.
+
+Total:
+37+36=73.
+
+This is especially relevant to the existing 18/19 bridge:
+18+19=37.
+The four consecutive-range values 16,18,19,20 sum to73; equivalently 16+17+18+19+20=90 and the missing17 gives 73.
+
+The odd/even partition is structural and predefined by word position; it was not chosen by numerical magnitude.
+
+### 10.5 Word-level anchors
+Ordinal:
+משה=39 = יהוה+אחד.
+לוי=28 = רוב ordinal.
+קהת=46 = לוי regular.
+עמית=61 = עמית ordinal / אני regular.
+
+Albam ordinal:
+משה=28 = רוב ordinal.
+לוי=39 = יהוה+אחד.
+עמית=39 = יהוה+אחד.
+
+These are secondary correspondences and should not be counted as independent evidence.
+
+## 11. Current strongest formulation
+The phrase משה לוי קהת עמית carries the ROV signature in two exact transformed channels:
+Albam regular ->888.
+Albam ordinal ->141.
+
+Its unttransformed channels then add existing ROVGRID residues:
+regular 1416=888+528.
+ordinal 174=141+33.
+
+And its positional parity splits generate:
+Albam: total/difference =888/528.
+Small: odd/even =22/26.
+Pi HOMEPOWER: odd/even =37/36, total73.
+
+This is currently a stronger structural object than a single gematria equality because several fixed, independently defined transforms and positional partitions converge on pre-existing ROVGRID anchors.
