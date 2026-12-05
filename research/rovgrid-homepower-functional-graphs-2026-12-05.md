@@ -200,3 +200,59 @@ Exhaustive graph facts are exact for the listed 12 constants and six expressions
 Semantic correspondences to gematria anchors are secondary annotations.
 The graph enumeration itself is not a p-value and does not establish causal significance.
 Prospective predictions must still specify constant, expression, starting address, and success criterion before evaluation.
+
+
+## Fixed-point specificity controls
+
+### pi / Hebrew full name at address 28
+At p=28, component contributions are:
+עמית=6
+מייק=6
+רוב=16
+Total R=28.
+
+Non-empty subset sums of the three components are:
+6, 6, 16, 12, 22, 22, 28.
+Only the full three-component name equals the address 28.
+
+Direct word control:
+F(pi,28,"רוב")=16, not 28.
+
+Thus the fixed point 28 belongs to the full Hebrew name vector R, not to the word רוב alone.
+
+### pi / English full name at address 55
+At p=55, component contributions are:
+AMIT=27
+MIKE=14
+ROV=14
+Total E=55.
+
+Non-empty subset sums:
+27, 14, 14, 41, 41, 28, 55.
+Only the full three-component name equals the address 55.
+
+Direct word control:
+F(pi,55,"ROV")=14, not 55.
+
+Thus the fixed point 55 belongs to the full English name vector E, not to ROV alone.
+
+### paired fixed points
+F(pi,28,R)=28.
+F(pi,55,E)=55.
+28+55=83.
+
+83 is independently an external canonical center index in the 165 construction. The arithmetic 28+55=83 is exact; interpreting the center-index connection is secondary.
+
+## phi / A isolated fixed point at 73
+F(phi,73,A)=73.
+The A expression decomposes as A = א + B at the vector level.
+
+At address73:
+F(phi,73,B)=65.
+F(phi,73,א)=8.
+65+8=73.
+
+The fixed point is isolated in the complete internal A-domain: no other internal address reaches 73 under phi/A.
+Removing the initial א breaks the fixed point: B gives65, not73.
+
+This is a direct HOMEPOWER example where the added א is the exact term that closes an isolated fixed point.
