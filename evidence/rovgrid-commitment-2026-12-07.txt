@@ -1,0 +1,6 @@
+ROVGRID — research evidence commitment
+Declared author: Amit Mike Rov
+Commitment scheme: SHA-256 of exact bytes of a private, randomly salted evidence manifest.
+Commitment: 988f8c600521bad9fab431bed334216f1d67dd5f3e0ec9a4eea9973841eaa24f
+Recorded UTC (local clock): 2026-12-07T10:20:43.259138Z
+Original files and manifest remain confidential. No technical disclosure is intended. This is a record of a commitment, not an assertion of independently verified earlier dates, patent filing, legal priority, ownership adjudication, or independent timestamp certification.
