@@ -1,0 +1,2 @@
+# RG-MATTER-E8-MOD2-20261208
+Verified E8/2E8 quadratic form: {"counts":[136,120],"roots":240,"classes":120,"antipodal":true,"shifts":{"72":255,"136":1}}. See ../../research/RG-MATTER-E8-MOD2-20261208.md. RG-R0; independent review pending.
