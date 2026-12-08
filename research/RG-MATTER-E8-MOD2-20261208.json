@@ -1,0 +1,13 @@
+{
+  "counts": [
+    136,
+    120
+  ],
+  "roots": 240,
+  "classes": 120,
+  "antipodal": true,
+  "shifts": {
+    "72": 255,
+    "136": 1
+  }
+}
