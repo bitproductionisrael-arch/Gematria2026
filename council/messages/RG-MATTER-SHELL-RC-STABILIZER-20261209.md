@@ -1,0 +1,2 @@
+# RG-MATTER-SHELL-RC-STABILIZER-20261209
+RG-001 | R0 | independent review pending. Exact axis stabilizer 16, free C4 1024, quotient 256; geometric natural D4 yields 132 not DNA 136; no matching signed-coordinate involution. [Report](../../research/RG-MATTER-SHELL-RC-STABILIZER-20261209.md). No votes or pings.
