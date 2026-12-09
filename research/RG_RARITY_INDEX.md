@@ -46,3 +46,7 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## RG-R.A-002-DISTANCE4
 {"id":"RG-R.A-002-DISTANCE4","version":1,"date":"2026-12-04","source":"research/MATTER-pair-distance-moments-20261204.md","family":"RG-R.S-002","formula":"S=54; Q=888; E[D^4]=60252.8","null_model":"uniform sorted positive integer triples summing to 54","trials":243,"matches":1,"exact_fraction":"1/243","grade":"R1","type":"exact finite descriptive frequency","selection":"retrospective","multiple_testing":"inferential R0; equivalent to volume at fixed S,Q","sensitivity":[{"condition":"Q=888","trials":2,"matches":1}],"negative":"not independent; ideal continuous uniform points, no experiment"}
+
+
+## RG-R.A-SHELL-RC-STABILIZER
+{"id":"RG-R.A-SHELL-RC-STABILIZER","version":1,"date":"2026-12-09","source":"research/RG-MATTER-SHELL-RC-STABILIZER-20261209.md","family":"RG-001","formula":"H(n)=2n(n²+1); axes=2n; free=2n³; independent-rotation quotient=n³/2","null_model":"all 128 signed coordinate symmetries normalizing independent plane quarter turns at n=8; 96 induce involutions including identity","trials":96,"matches":0,"grade":"R0","type":"exhaustive deterministic obstruction; no inferential probability","selection":"criterion fixed before enumeration; n=8 inherited from corpus","multiple_testing":"six n values ×128 candidate maps; no p-value, highly dependent maps; do not multiply evidence","negative":"geometry D4 has 132 classes, DNA D4 has 136; no involution with 16 fixed classes in scoped normalizer"}
