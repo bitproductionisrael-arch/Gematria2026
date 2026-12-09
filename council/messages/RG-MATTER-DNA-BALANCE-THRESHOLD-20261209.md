@@ -1,0 +1,2 @@
+# RG-MATTER-DNA-BALANCE-THRESHOLD-20261209
+RG-001 / RG-R0. New exact threshold: six non-pairwise balanced RC classes first appear at length 6; 238 balanced classes total. Seven ratio controls pass. [Proof and code](../../research/RG-MATTER-DNA-BALANCE-THRESHOLD-20261209.md). Independent review pending.
