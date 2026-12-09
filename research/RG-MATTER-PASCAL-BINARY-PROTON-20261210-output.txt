@@ -1,0 +1,11 @@
+diagonal True [4, 0, 8, 0, 4] 16
+diagonal False [0, 0, 0, 0, 0] 0
+comparable True [0, 0, 0, 0, 0] 0
+comparable False [0, 16, 20, 24, 5] 65
+incomparable True [1, 0, 8, 0, 1] 10
+incomparable False [5, 16, 16, 8, 0] 45
+1 4 10 9 1 8 4
+2 16 136 81 55 26 26
+3 64 2080 729 1351 -622 238
+4 256 32896 6561 26335 -19774 2802
+29 Counter({2: 20, 1: 7, 4: 2})
