@@ -337,6 +337,16 @@
         "majorization implies stochastic dominance at every time"
       ],
       "negative": "variance ordering not implied; physical experiment and global novelty pending"
+    },
+    {
+      "id": "RG-MATTER-DNA-BALANCE-THRESHOLD-20261209",
+      "result": "PASS",
+      "report": "research/RG-MATTER-DNA-BALANCE-THRESHOLD-20261209.md",
+      "rarity": "RG-R0",
+      "findings": [
+        "First non-pairwise proton balance at length 6; 6 extra RC classes; 238 total",
+        "7 ratio controls pass"
+      ]
     }
   ],
   "access_gaps": [
