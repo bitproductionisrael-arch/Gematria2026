@@ -3,7 +3,7 @@
   "date": "2026-12-01",
   "corpus_grade": "R0",
   "coverage": {
-    "audited": 11,
+    "audited": 12,
     "total": null
   },
   "families": [
@@ -360,6 +360,22 @@
       "selection": "retrospective corpus selectors",
       "multiple_testing": "no inferential p-value; correlated selectors, do not multiply",
       "negative": "binary alphabet with length 4 also reproduces 136→55; no canonical Pascal-cell bijection or biological causality"
+    },
+    {
+      "id": "RG-R.A-PASCAL-BINARY-PROTON",
+      "version": 1,
+      "date": "2026-12-10",
+      "source": "research/RG-MATTER-PASCAL-BINARY-PROTON-20261210.md",
+      "family": "RG-001",
+      "formula": "136=16+65+10+45; 81=16+65;55=10+45;26=16+10;110=65+45",
+      "null_model": "all 136 unordered pairs of 4-bit blocks; block lengths m≥1 with fixed positive proton-weight encoding",
+      "trials": 136,
+      "matched_balance": 26,
+      "grade": "R0",
+      "type": "exact cross-classification and infinite length selector",
+      "selection": "retrospective corpus targets; binary labeling ordered by measured free-base proton counts",
+      "multiple_testing": "dependent counts and prior targets; no p-value",
+      "negative": "natural nested RC quotient restricted to even Pascal cells covers 29 of 55 images, not a bijection"
     }
   ]
 }
