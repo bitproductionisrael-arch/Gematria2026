@@ -30,7 +30,8 @@
     "Name geometry N1–N5: independent review, compare public 4+4+3 controls and historical glyph sources; no lock during consolidation",
     "MATTER batch 001 dossier: early-depth discrimination and shadow profile controls; no lock",
     "ABC cycle3: independent review; prior coverage claim corrected",
-    "BKR RESET normalized final-ordinal control; historical provenance pending"
+    "BKR RESET normalized final-ordinal control; historical provenance pending",
+    "RG-001: test alternative natural C4 actions bridging shell and DNA; preserve 132 obstruction"
   ],
   "experiments": [
     {
@@ -413,9 +414,10 @@
     "council/messages/MATTER-cuboid-heat-crossings-20261201.md",
     "council/messages/MATTER-homometric-spring-discrimination-20261201.md",
     "council/messages/MATTER-YHWH-PI-cycle1-20261202.md",
-    "council/messages/MATTER-DNA-quotient-information-20261202.md"
+    "council/messages/MATTER-DNA-quotient-information-20261202.md",
+    "council/messages/RG-MATTER-SHELL-RC-STABILIZER-20261209.md"
   ],
-  "last_cycle": "MATTER-YHWH-PI-cycle1-20261202",
+  "last_cycle": "RG-MATTER-SHELL-RC-STABILIZER-20261209",
   "schedule_status": "Repository read verified",
   "feedback": {
     "cycle": "MATTER-SHELL-BIJECTION-01",
@@ -488,8 +490,8 @@
     "report": "research/MATTER-hypercube-resistance-tomography-20261129.md"
   },
   "latest_independent_research": {
-    "date": "2026-12-04",
-    "path": "research/MATTER-pair-distance-moments-20261204.md"
+    "date": "2026-12-09",
+    "path": "research/RG-MATTER-SHELL-RC-STABILIZER-20261209.md"
   },
   "independent_research_history": [
     {
@@ -617,6 +619,14 @@
       "message": "council/messages/MATTER-pair-distance-moments-20261204.md",
       "scope": "exact continuous uniform pair distance moments",
       "commit": "ad414b09c96ebdcde0e197a958e6d38c50ed5f39"
+    },
+    {
+      "id": "RG-MATTER-SHELL-RC-STABILIZER-20261209",
+      "report": "research/RG-MATTER-SHELL-RC-STABILIZER-20261209.md",
+      "message": "council/messages/RG-MATTER-SHELL-RC-STABILIZER-20261209.md",
+      "scope": "exact axis-stabilizer theorem and signed-normalizer obstruction",
+      "grade": "R0",
+      "commit": "d927850d97ace21ea01fb61b2b847a8cea25d02f"
     }
   ],
   "rg_rarity_index": {
@@ -624,9 +634,9 @@
     "date": "2026-12-01",
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
-    "last_record": "RG-R.A-002-DISTANCE4",
-    "report": "research/MATTER-pair-distance-moments-20261204.md",
-    "scope": "1/243 descriptive, dependent on volume; corpus R0",
+    "last_record": "RG-R.A-SHELL-RC-STABILIZER",
+    "report": "research/RG-MATTER-SHELL-RC-STABILIZER-20261209.md",
+    "scope": "deterministic obstruction; R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
   },
   "yhwh_pi_20261201": {
