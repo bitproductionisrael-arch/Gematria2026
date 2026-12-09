@@ -58,3 +58,7 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## RG-R.A-PASCAL-DYADIC-SELECTOR
 {"id":"RG-R.A-PASCAL-DYADIC-SELECTOR","version":1,"date":"2026-12-10","source":"research/RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210.md","family":"RG-001","formula":"T_N−T_M=3^k; A/B=32/5; q=2^a,N=q^l=2^k","null_model":"all dyadic alphabets with fixed-point-free complement, block length l≥1; finite audit a,l=1..12","trials":144,"matches":2,"joint_matches":1,"grade":"R0","type":"deterministic infinite classification and finite verification","selection":"retrospective corpus selectors","multiple_testing":"no inferential p-value; correlated selectors, do not multiply","negative":"binary alphabet with length 4 also reproduces 136→55; no canonical Pascal-cell bijection or biological causality"}
+
+
+## RG-R.A-PASCAL-BINARY-PROTON
+{"id":"RG-R.A-PASCAL-BINARY-PROTON","version":1,"date":"2026-12-10","source":"research/RG-MATTER-PASCAL-BINARY-PROTON-20261210.md","family":"RG-001","formula":"136=16+65+10+45; 81=16+65;55=10+45;26=16+10;110=65+45","null_model":"all 136 unordered pairs of 4-bit blocks; block lengths m≥1 with fixed positive proton-weight encoding","trials":136,"matched_balance":26,"grade":"R0","type":"exact cross-classification and infinite length selector","selection":"retrospective corpus targets; binary labeling ordered by measured free-base proton counts","multiple_testing":"dependent counts and prior targets; no p-value","negative":"natural nested RC quotient restricted to even Pascal cells covers 29 of 55 images, not a bijection"}
