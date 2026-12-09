@@ -54,3 +54,7 @@ Structural rarity is independent of retrospective discovery; search significance
 
 ## RG-R.A-DNA-PROTON-GC-26-37-73
 {"id":"RG-R.A-DNA-PROTON-GC-26-37-73","version":1,"date":"2026-12-09","source":"research/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md","family":"RG-001","formula":"136=26+(5+32)+(36+32+5); 37*73=2701","null_model":"exhaustive 256 4-mers, 136 RC classes; balance P=272; GC count 0..4","trials":136,"matches":26,"grade":"R0","type":"deterministic partition, no inferential probability","selection":"GC threshold examined after observing corpus target; two symmetric orientations, no independent evidence multiplication","multiple_testing":"post-hoc; no justified global correction or p-value","negative":"no physical mechanism or biological frequency inferred; free-base model only"}
+
+
+## RG-R.A-PASCAL-DYADIC-SELECTOR
+{"id":"RG-R.A-PASCAL-DYADIC-SELECTOR","version":1,"date":"2026-12-10","source":"research/RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210.md","family":"RG-001","formula":"T_N−T_M=3^k; A/B=32/5; q=2^a,N=q^l=2^k","null_model":"all dyadic alphabets with fixed-point-free complement, block length l≥1; finite audit a,l=1..12","trials":144,"matches":2,"joint_matches":1,"grade":"R0","type":"deterministic infinite classification and finite verification","selection":"retrospective corpus selectors","multiple_testing":"no inferential p-value; correlated selectors, do not multiply","negative":"binary alphabet with length 4 also reproduces 136→55; no canonical Pascal-cell bijection or biological causality"}
