@@ -1,0 +1,2 @@
+# RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210
+RG-001 | R0 | Pascal parity and nested RC loss coincide only at (q,l)=(2,4),(4,2) in all dyadic alphabets. Stage ratio 32:5 selects (4,2). 144 model controls; 14 direct enumerations. [Report](../../research/RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210.md). Independent review pending.
