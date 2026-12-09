@@ -3,7 +3,7 @@
   "date": "2026-12-01",
   "corpus_grade": "R0",
   "coverage": {
-    "audited": 9,
+    "audited": 10,
     "total": null
   },
   "families": [
@@ -327,6 +327,22 @@
       "selection": "criterion fixed before enumeration; n=8 inherited from corpus",
       "multiple_testing": "six n values ×128 candidate maps; no p-value, highly dependent maps; do not multiply evidence",
       "negative": "geometry D4 has 132 classes, DNA D4 has 136; no involution with 16 fixed classes in scoped normalizer"
+    },
+    {
+      "id": "RG-R.A-DNA-PROTON-GC-26-37-73",
+      "version": 1,
+      "date": "2026-12-09",
+      "source": "research/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md",
+      "family": "RG-001",
+      "formula": "136=26+(5+32)+(36+32+5); 37*73=2701",
+      "null_model": "exhaustive 256 4-mers, 136 RC classes; balance P=272; GC count 0..4",
+      "trials": 136,
+      "matches": 26,
+      "grade": "R0",
+      "type": "deterministic partition, no inferential probability",
+      "selection": "GC threshold examined after observing corpus target; two symmetric orientations, no independent evidence multiplication",
+      "multiple_testing": "post-hoc; no justified global correction or p-value",
+      "negative": "no physical mechanism or biological frequency inferred; free-base model only"
     }
   ]
 }
