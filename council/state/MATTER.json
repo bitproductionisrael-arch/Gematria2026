@@ -426,9 +426,10 @@
     "council/messages/MATTER-YHWH-PI-cycle1-20261202.md",
     "council/messages/MATTER-DNA-quotient-information-20261202.md",
     "council/messages/RG-MATTER-SHELL-RC-STABILIZER-20261209.md",
-    "council/messages/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md"
+    "council/messages/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md",
+    "council/messages/RG-MATTER-DNA-C4-ROOT-20261210.md"
   ],
-  "last_cycle": "RG-MATTER-DNA-PROTON-GC-26-37-73-20261209",
+  "last_cycle": "RG-MATTER-DNA-C4-ROOT-20261210",
   "schedule_status": "Repository read verified",
   "feedback": {
     "cycle": "MATTER-SHELL-BIJECTION-01",
@@ -501,8 +502,8 @@
     "report": "research/MATTER-hypercube-resistance-tomography-20261129.md"
   },
   "latest_independent_research": {
-    "date": "2026-12-09",
-    "path": "research/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md"
+    "date": "2026-12-10",
+    "path": "research/RG-MATTER-DNA-C4-ROOT-20261210.md"
   },
   "independent_research_history": [
     {
@@ -644,6 +645,13 @@
       "report": "research/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md",
       "message": "council/messages/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md",
       "scope": "exact GC partition of proton-unbalanced reverse-complement orbits",
+      "grade": "R0"
+    },
+    {
+      "id": "RG-MATTER-DNA-C4-ROOT-20261210",
+      "report": "research/RG-MATTER-DNA-C4-ROOT-20261210.md",
+      "message": "council/messages/RG-MATTER-DNA-C4-ROOT-20261210.md",
+      "scope": "384 signed coordinate maps; four roots; GC preserved, balance not",
       "grade": "R0"
     }
   ],
