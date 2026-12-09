@@ -40,5 +40,12 @@
     "next": "Resume Shanahan/Jolany source dossier and prior reading cursors",
     "previous_verified_path": "research/ARCHIVIST-YHWH-PI-4-cycle3-20261202.md",
     "previous_verified_blob": "b6ecccceb6d41834d96f67af511a55964695cfd9"
+  },
+  "latest_cyclotomic_extension": {
+    "date": "2026-12-09",
+    "verified_path": "research/ARCHIVIST-cyclotomic-2701-orbits-20261209.md",
+    "verified_blob": "21ff47837c95e61974fbdef0a2b622a54ead1cff",
+    "council_message": "council/messages/ARCHIVIST-cyclotomic-2701-orbits-20261209.md",
+    "status": "verified arithmetic extension; source-page reading pending; no priority counter change"
   }
 }
