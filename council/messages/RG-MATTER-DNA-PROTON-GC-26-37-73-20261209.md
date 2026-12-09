@@ -1,0 +1,2 @@
+# RG-MATTER-DNA-PROTON-GC-26-37-73-20261209
+RG-001 | R0. New exact GC-count partition of proton-unbalanced RC orbits: 37+36+37=110, hence 26+37+73=136. Post-hoc corpus bridge; no biological mechanism. [Report](../../research/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md).
