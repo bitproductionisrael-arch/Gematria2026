@@ -1,0 +1,2 @@
+# RG-MATTER-DNA-C4-ROOT-20261210
+Four coordinate/complement C4 roots of RC; 70 orbits, all preserve GC, none preserve proton balance. Shell 132 obstruction remains. R0. [Report](../../research/RG-MATTER-DNA-C4-ROOT-20261210.md).
