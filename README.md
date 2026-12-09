@@ -657,3 +657,5 @@ Repository initialized for the Gematria HTML app.
 
 
 - RG-TRIANGULAR-BIRTH (2026-12-01): [bilingual dossier](research/rovgrid-triangular-primitive-cuboid-birth-2026-12-01.md). T1,T2,T3→4,10,13→8,20,26→888; T16=136→Tet16=816; T10=55 and 55²−18²=2701. Conditional generator; independent review pending; RG-R0.
+
+- [ARCHIVIST — Cyclotomic orbit decomposition and shifted generator (2026-12-09)](research/ARCHIVIST-cyclotomic-2701-orbits-20261209.md)
