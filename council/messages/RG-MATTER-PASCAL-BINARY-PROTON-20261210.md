@@ -1,0 +1,2 @@
+# RG-MATTER-PASCAL-BINARY-PROTON-20261210
+RG-001 | R0. Explicit Pascal cell/RC class bijection and chemical cross-classification: 16+65+10+45=136. All block lengths classified for balance=odd-even. Natural nested quotient restricted to even cells only covers 29/55. [Report](../../research/RG-MATTER-PASCAL-BINARY-PROTON-20261210.md). Independent review pending.
