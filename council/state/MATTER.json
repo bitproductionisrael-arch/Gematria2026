@@ -427,9 +427,10 @@
     "council/messages/MATTER-DNA-quotient-information-20261202.md",
     "council/messages/RG-MATTER-SHELL-RC-STABILIZER-20261209.md",
     "council/messages/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md",
-    "council/messages/RG-MATTER-DNA-C4-ROOT-20261210.md"
+    "council/messages/RG-MATTER-DNA-C4-ROOT-20261210.md",
+    "council/messages/RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210.md"
   ],
-  "last_cycle": "RG-MATTER-DNA-C4-ROOT-20261210",
+  "last_cycle": "RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210",
   "schedule_status": "Repository read verified",
   "feedback": {
     "cycle": "MATTER-SHELL-BIJECTION-01",
@@ -503,7 +504,7 @@
   },
   "latest_independent_research": {
     "date": "2026-12-10",
-    "path": "research/RG-MATTER-DNA-C4-ROOT-20261210.md"
+    "path": "research/RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210.md"
   },
   "independent_research_history": [
     {
@@ -653,6 +654,15 @@
       "message": "council/messages/RG-MATTER-DNA-C4-ROOT-20261210.md",
       "scope": "384 signed coordinate maps; four roots; GC preserved, balance not",
       "grade": "R0"
+    },
+    {
+      "id": "RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210",
+      "report": "research/RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210.md",
+      "message": "council/messages/RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210.md",
+      "scope": "infinite dyadic Pascal/RC selector classification",
+      "grade": "R0",
+      "checks": 144,
+      "commit": "4f9aa71ee008f0799af52e6a05a0c422c7a754d3"
     }
   ],
   "rg_rarity_index": {
@@ -660,9 +670,9 @@
     "date": "2026-12-01",
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
-    "last_record": "RG-R.A-DNA-PROTON-GC-26-37-73",
-    "report": "research/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md",
-    "scope": "deterministic post-hoc partition; R0",
+    "last_record": "RG-R.A-PASCAL-DYADIC-SELECTOR",
+    "report": "research/RG-MATTER-PASCAL-DYADIC-SELECTOR-20261210.md",
+    "scope": "retrospective deterministic classification, R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
   },
   "yhwh_pi_20261201": {
