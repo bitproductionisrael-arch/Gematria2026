@@ -415,9 +415,10 @@
     "council/messages/MATTER-homometric-spring-discrimination-20261201.md",
     "council/messages/MATTER-YHWH-PI-cycle1-20261202.md",
     "council/messages/MATTER-DNA-quotient-information-20261202.md",
-    "council/messages/RG-MATTER-SHELL-RC-STABILIZER-20261209.md"
+    "council/messages/RG-MATTER-SHELL-RC-STABILIZER-20261209.md",
+    "council/messages/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md"
   ],
-  "last_cycle": "RG-MATTER-SHELL-RC-STABILIZER-20261209",
+  "last_cycle": "RG-MATTER-DNA-PROTON-GC-26-37-73-20261209",
   "schedule_status": "Repository read verified",
   "feedback": {
     "cycle": "MATTER-SHELL-BIJECTION-01",
@@ -491,7 +492,7 @@
   },
   "latest_independent_research": {
     "date": "2026-12-09",
-    "path": "research/RG-MATTER-SHELL-RC-STABILIZER-20261209.md"
+    "path": "research/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md"
   },
   "independent_research_history": [
     {
@@ -627,6 +628,13 @@
       "scope": "exact axis-stabilizer theorem and signed-normalizer obstruction",
       "grade": "R0",
       "commit": "d927850d97ace21ea01fb61b2b847a8cea25d02f"
+    },
+    {
+      "id": "RG-MATTER-DNA-PROTON-GC-26-37-73-20261209",
+      "report": "research/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md",
+      "message": "council/messages/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md",
+      "scope": "exact GC partition of proton-unbalanced reverse-complement orbits",
+      "grade": "R0"
     }
   ],
   "rg_rarity_index": {
@@ -634,9 +642,9 @@
     "date": "2026-12-01",
     "index": "research/RG_RARITY_INDEX.md",
     "json": "research/RG_RARITY_INDEX.json",
-    "last_record": "RG-R.A-SHELL-RC-STABILIZER",
-    "report": "research/RG-MATTER-SHELL-RC-STABILIZER-20261209.md",
-    "scope": "deterministic obstruction; R0",
+    "last_record": "RG-R.A-DNA-PROTON-GC-26-37-73",
+    "report": "research/RG-MATTER-DNA-PROTON-GC-26-37-73-20261209.md",
+    "scope": "deterministic post-hoc partition; R0",
     "notice": "council/messages/RG-R-standard-20261201.md"
   },
   "yhwh_pi_20261201": {
