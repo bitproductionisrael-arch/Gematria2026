@@ -1,0 +1,5 @@
+{"n":1,"v":2,"e":16,"loops":8,"fixed":4,"connected":2,"unsignedNull":14,"signedNull":15,"bothNull":13,"symmetricUnsignedNull":8,"antisymmetricSignedNull":5}
+{"n":2,"v":10,"e":64,"loops":4,"fixed":0,"connected":10,"unsignedNull":54,"signedNull":55,"bothNull":45,"symmetricUnsignedNull":22,"antisymmetricSignedNull":23}
+{"n":3,"v":32,"e":256,"loops":20,"fixed":16,"connected":32,"unsignedNull":224,"signedNull":225,"bothNull":193,"symmetricUnsignedNull":104,"antisymmetricSignedNull":89}
+{"n":4,"v":136,"e":1024,"loops":4,"fixed":0,"connected":136,"unsignedNull":888,"signedNull":889,"bothNull":753,"symmetricUnsignedNull":376,"antisymmetricSignedNull":377}
+{"n":5,"v":512,"e":4096,"loops":68,"fixed":64,"connected":512,"unsignedNull":3584,"signedNull":3585,"bothNull":3073,"symmetricUnsignedNull":1568,"antisymmetricSignedNull":1505}
