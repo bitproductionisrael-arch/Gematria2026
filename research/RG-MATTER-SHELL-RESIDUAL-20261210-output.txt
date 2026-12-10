@@ -1,0 +1,5 @@
+swap 136 8 64
+conj 136 16 60
+flip 136 8 64
+DNA 136 8 64
+equivariance checks 136
