@@ -1,0 +1,2 @@
+function count(a,b){let h=new Map();for(let u=0;u<16;u++){let w=a*((u&1)+((u>>2)&1))+b*(((u>>1)&1)+((u>>3)&1));h.set(w,(h.get(w)||0)+1)}return [...h.values()].reduce((s,v)=>s+v*(v+1)/2,0)}
+let hist={},bad=0;for(let a=1;a<=100;a++)for(let b=1;b<=100;b++){let c=count(a,b);hist[c]=(hist[c]||0)+1;if((c===26)!==(a!==b&&a!==2*b&&b!==2*a))bad++}console.log(JSON.stringify({hist,bad,DNA:count(12,8)}));
