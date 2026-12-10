@@ -1,0 +1,2 @@
+# RG-MATTER-SHELL-RESIDUAL-20261210
+RG-001 R0: shell and DNA residual involutions share 8 fixed and 64 paired classes; explicit noncanonical equivariant bijection. Conjugation control fails. [Report](../../research/RG-MATTER-SHELL-RESIDUAL-20261210.md).
