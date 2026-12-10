@@ -1,0 +1,1 @@
+RG-001 / RG-003, R0. 888 divisibility recurs at m=2 mod 18; 73 never divides the residual. [Report](../../research/RG-MATTER-DNA-RESIDUAL-MODULAR-20261210.md).
