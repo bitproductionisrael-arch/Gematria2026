@@ -1,0 +1,2 @@
+# RG-MATTER-DNA-ORBIT-SPECTRUM-20261210
+RG-001: reversal and reverse complement conjugate at even length, distinguishable at odd length. 888 not unique to RC; n=5 gives 544 vs 512. [Report](../../research/RG-MATTER-DNA-ORBIT-SPECTRUM-20261210.md). R0; independent review pending.
