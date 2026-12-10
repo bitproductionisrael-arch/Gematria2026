@@ -1,0 +1,2 @@
+# RG-MATTER-PROTON-WEIGHT-CONTROL-20261210
+RG-001 R0: 9800/10000 positive additive weight pairs reproduce chemical balance 26. Exact exception ratios 1,2,1/2. Downgrade chemical specificity, retain identity. [Report](../../research/RG-MATTER-PROTON-WEIGHT-CONTROL-20261210.md).
