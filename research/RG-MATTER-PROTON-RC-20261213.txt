@@ -1,0 +1,4 @@
+orbit histogram [(0, 26), (4, 20), (8, 25), (12, 24), (16, 10), (20, 16), (24, 6), (28, 4), (32, 4), (40, 1)]
+neutral words 36 neutral orbits 26 fixed 16
+nonneutral orbits 110
+control [(36, 4378), (44, 44), (96, 67)] trials 4489
