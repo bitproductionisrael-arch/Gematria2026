@@ -1,0 +1,1 @@
+RG-001: five-mer symmetry obstruction; orbit sizes 64/384/576, no invariant 136/888 split. RG-R0. See research/RG-MATTER-5MER-SYMMETRY-20261213.md. Chemical subgroup remains open.
