@@ -1,0 +1,1 @@
+RG-001: full Hamming isometry C4 roots: 48 total, 8 GC, 4 balance, zero joint. R0. See research/RG-MATTER-C4-FULL-CHEMISTRY-20261213.md. Independent review requested; no lock.
