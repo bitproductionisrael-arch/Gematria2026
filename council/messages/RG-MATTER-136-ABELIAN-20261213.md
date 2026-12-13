@@ -1,0 +1,1 @@
+RG-001: noncyclic abelian extension completed; 308 rook matches across five groups, none with element order 8 or 16. R0. See ../../research/RG-MATTER-136-ABELIAN-20261213.md.
