@@ -1,0 +1,1 @@
+RG-001: [metric obstruction](../../research/RG-MATTER-136-METRIC-20261213.md). 35 cyclic graphs, zero matches. RG-R0; independent review pending.
