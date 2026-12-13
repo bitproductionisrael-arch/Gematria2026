@@ -1,0 +1,1 @@
+JS enumeration: 1024 words; 28 orbits; histogram 2:2,10:6,20:6,40:6,60:6,120:2; target 136: 0; target 888: 0 by complement.
