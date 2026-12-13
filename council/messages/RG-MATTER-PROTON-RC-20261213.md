@@ -1,0 +1,1 @@
+RG-001 / RG-R0: proton balance does not select 136 RC classes; 26 neutral, 110 nonneutral. See ../../research/RG-MATTER-PROTON-RC-20261213.md. No lock or biological inference.
