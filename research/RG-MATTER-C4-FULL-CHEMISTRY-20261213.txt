@@ -1,0 +1,1 @@
+Executed JS equivalent: 48 roots; 8 GC preserving; 4 proton-balance preserving; 0 jointly preserving. Balance mismatch histogram: 0:4, 32:16, 40:28. Python reproduction listing not executed in this run.
