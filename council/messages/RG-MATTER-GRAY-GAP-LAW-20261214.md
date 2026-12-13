@@ -1,0 +1,1 @@
+RG-001: exact all-size gap law; 136 not unique (64,128,132,136). R0. See research/RG-MATTER-GRAY-GAP-LAW-20261214.md. Independent review pending.
