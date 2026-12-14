@@ -1,0 +1,2 @@
+function q(u,v,m){let s=0;for(let i=0;i<m;i++){s^=((u>>i)&1)*Number(((u^v)>>(i+1))===0);s^=((u&v)>>i)&1;}return s;}
+for(let m=1;m<=8;m++){let n=1<<m,a=[],z=0;for(let v=0;v<n;v++)for(let u=0;u<n;u++){let t=q(u,v,m);if((t^q(v,u,m))!==Number(u!==v)||(u===v&&t))throw Error("selector");a.push(t);z+=1-t;}for(let i=0;i<2*m;i++)for(let x=0;x<a.length;x++)if(x>>i&1)a[x]^=a[x^(1<<i)];let d=0;for(let x=0;x<a.length;x++)if(a[x])d=Math.max(d,x.toString(2).replace(/0/g,"").length);if(d!==Math.max(2,m))throw Error("degree");console.log(m,n*n,z,d);}
