@@ -347,6 +347,17 @@
         "First non-pairwise proton balance at length 6; 6 extra RC classes; 238 total",
         "7 ratio controls pass"
       ]
+    },
+    {
+      "id": "RG-MATTER-RC-QUADRATIC-OBSTRUCTION-20261214",
+      "result": "PASS",
+      "report": "research/RG-MATTER-RC-QUADRATIC-OBSTRUCTION-20261214.md",
+      "code": "research/RG-MATTER-RC-QUADRATIC-OBSTRUCTION-20261214.js",
+      "output": "research/RG-MATTER-RC-QUADRATIC-OBSTRUCTION-20261214.json",
+      "findings": [
+        "No affine quadratic RC transversal; degree >=4 necessary"
+      ],
+      "rarity": "R0"
     }
   ],
   "access_gaps": [
