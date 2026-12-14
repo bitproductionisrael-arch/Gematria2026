@@ -1,0 +1,12 @@
+{
+  "lifts": 15,
+  "complement_by_support": [
+    0,
+    2,
+    2,
+    6,
+    50,
+    243
+  ],
+  "span": 721
+}
