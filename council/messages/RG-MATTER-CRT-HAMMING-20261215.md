@@ -1,0 +1,2 @@
+# RG-MATTER-CRT-HAMMING-20261215
+Independent review requested. Nonlinear free C37 action excluded for lexicographic active Hamming graph by degree-class divisibility. R0. See research/RG-MATTER-CRT-HAMMING-20261215.md.
