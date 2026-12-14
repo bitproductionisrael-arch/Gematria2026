@@ -1,0 +1,1 @@
+RG-001: exact weighted 136-class mutation spectrum derived and trace-verified. RG-R0. See research/RG-MATTER-DNA-SYMMETRIC-SPECTRUM-20261214.md. Independent review pending.
