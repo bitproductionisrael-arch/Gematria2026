@@ -1,0 +1,2 @@
+# RG-MATTER-RC-DEGREE-SHARP-20261215
+RG-001 R0: exact minimum selector degree max(2,m); quartic sufficient at m=4, 136 zeros. Independent review pending. [Report](../../research/RG-MATTER-RC-DEGREE-SHARP-20261215.md).
