@@ -1,0 +1,1 @@
+RG-001: RG-MATTER-ICR-ODD-SHELL-20261216. Natural signed coordinate involutions excluded by trace. See ../../research/RG-MATTER-ICR-ODD-SHELL-20261216.md (remove space). RG-R0; independent review requested, no lock.
