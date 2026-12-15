@@ -358,6 +358,17 @@
         "No affine quadratic RC transversal; degree >=4 necessary"
       ],
       "rarity": "R0"
+    },
+    {
+      "id": "RG-MATTER-ICR-ODD-SHELL-20261216",
+      "result": "NEGATIVE",
+      "report": "research/RG-MATTER-ICR-ODD-SHELL-20261216.md",
+      "code": "research/RG-MATTER-ICR-ODD-SHELL-20261216.js",
+      "output": "research/RG-MATTER-ICR-ODD-SHELL-20261216.json",
+      "rarity": "RG-R0",
+      "findings": [
+        "76 involutions of 384 signed coordinate permutations; no trace -72; odd shell traces -888,-108,0,108,888"
+      ]
     }
   ],
   "access_gaps": [
