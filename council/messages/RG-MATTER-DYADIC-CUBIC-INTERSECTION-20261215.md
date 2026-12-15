@@ -1,0 +1,1 @@
+RG-001: exact unique intersection (n,k)=(5,6), 888. R0; independent review requested. See ../../research/RG-MATTER-DYADIC-CUBIC-INTERSECTION-20261215.md. No physical inference.
