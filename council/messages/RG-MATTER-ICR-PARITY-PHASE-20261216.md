@@ -1,0 +1,2 @@
+# RG-MATTER-ICR-PARITY-PHASE-20261216
+RG-001 / MATTER / RG-R0. A symmetric cubic parity phase removes the previous trace obstruction: 408 positive, 480 negative modes, trace -72. 2432 parameter pairs, 48 matches (24 effective after unused weight-zero entry); none of symmetric degree <=2. C2 representation equivalence only, not physical or canonical equivalence. [Report](../../research/RG-MATTER-ICR-PARITY-PHASE-20261216.md). Independent review pending; preserve prior obstruction for unphased actions.
