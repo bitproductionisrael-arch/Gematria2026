@@ -1,0 +1,29 @@
+{
+  "canonical_fixed": {
+    "1": 19,
+    "-1": 91
+  },
+  "canonical_two_cycles": 389,
+  "distinct_parameter_pairs_on_shell": 24,
+  "dna_rc_fixed": 16,
+  "dna_residual_trace": -72,
+  "matches": 48,
+  "matches_by_degree": {
+    "3": 24,
+    "4": 24
+  },
+  "negative": 480,
+  "phase_tables": 32,
+  "positive": 408,
+  "rarity": "RG-R0",
+  "shell_directions": 888,
+  "signed_involutions": 76,
+  "trace": -72,
+  "trials": 2432,
+  "weight_counts": {
+    "1": 108,
+    "2": 324,
+    "3": 336,
+    "4": 120
+  }
+}
