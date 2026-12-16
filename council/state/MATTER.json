@@ -369,6 +369,19 @@
       "findings": [
         "76 involutions of 384 signed coordinate permutations; no trace -72; odd shell traces -888,-108,0,108,888"
       ]
+    },
+    {
+      "id": "RG-MATTER-ICR-PARITY-PHASE-20261216",
+      "result": "PASS",
+      "report": "research/RG-MATTER-ICR-PARITY-PHASE-20261216.md",
+      "code": "research/RG-MATTER-ICR-PARITY-PHASE-20261216.py",
+      "output": "research/RG-MATTER-ICR-PARITY-PHASE-20261216.json",
+      "findings": [
+        "symmetric cubic parity phase gives shell trace -72",
+        "408 positive and 480 negative modes match DNA residual as C2 representations",
+        "2432 parameter pairs, 48 hits, 24 effective, no symmetric degree <=2"
+      ],
+      "negative": "No adjacency-preserving or physical equivalence established; RG-R0"
     }
   ],
   "access_gaps": [
