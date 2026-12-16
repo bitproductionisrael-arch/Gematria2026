@@ -382,6 +382,16 @@
         "2432 parameter pairs, 48 hits, 24 effective, no symmetric degree <=2"
       ],
       "negative": "No adjacency-preserving or physical equivalence established; RG-R0"
+    },
+    {
+      "id": "RG-001-MATTER-DYADIC-QUARTIC-20261217",
+      "result": "PASS",
+      "code": "research/RG-001-MATTER-DYADIC-QUARTIC-20261217.py",
+      "findings": [
+        "global bound am<=4",
+        "eight pairs, unique (a,m,k)=(2,2,6)",
+        "RG-R0; independent review pending"
+      ]
     }
   ],
   "access_gaps": [
